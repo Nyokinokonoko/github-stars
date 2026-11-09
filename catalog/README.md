@@ -2,7 +2,7 @@
 
 **353** starred repositories by [`nyokinokonoko`](https://github.com/nyokinokonoko?tab=stars), organized by category.
 
-_Last updated: 2026-11-02T14:59:22+00:00_
+_Last updated: 2026-11-09T15:28:41+00:00_
 
 ## Categories
 
@@ -32,8 +32,8 @@ _Last updated: 2026-11-02T14:59:22+00:00_
 - **Swift** — 21
 - **Go** — 17
 - **—** — 14
-- **C++** — 10
-- **Rust** — 8
+- **Rust** — 9
+- **C++** — 9
 - **Jupyter Notebook** — 5
 - **Vue** — 5
 - **ShaderLab** — 5

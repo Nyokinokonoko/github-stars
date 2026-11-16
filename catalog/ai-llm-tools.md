@@ -2,45 +2,46 @@
 
 _LLM apps, agents, MCP servers, prompt tooling, AI assistants, model inference, and AI-powered products._
 
-**41** repositories.
+**42** repositories.
 
 [← Back to index](README.md)
 
 | Repository | Language | ★ | Summary | Tags |
 | --- | --- | --: | --- | --- |
-| [openai/whisper](https://github.com/openai/whisper) | Python | 112,287 | A robust, large-scale speech recognition model capable of multilingual transcription and translation. | `speech-recognition` `transcription` `ai` `python` |
-| [PaddlePaddle/PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) | Python | 92,465 | A multilingual OCR toolkit that converts images and PDFs into structured data for AI. | `ocr` `paddlepaddle` `computer-vision` |
-| [upscayl/upscayl](https://github.com/upscayl/upscayl) | TypeScript | 52,084 | A cross-platform desktop application for upscaling images using advanced AI models. | `image-upscaling` `ai` `desktop-app` `electron` |
-| [moeru-ai/airi](https://github.com/moeru-ai/airi) | TypeScript | 51,237 | Self-hosted AI companion capable of real-time voice chat and playing games like Minecraft. | `ai-companion` `vtuber` `voice-chat` |
-| [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) | TypeScript | 39,376 | A Model Context Protocol server implementation for browser automation using Playwright. | `mcp` `playwright` `browser-automation` |
-| [khoj-ai/khoj](https://github.com/khoj-ai/khoj) | Python | 38,089 | A self-hostable AI personal assistant that searches your documents and the web. | `ai-agent` `rag` `self-hosted` `search` |
-| [google-labs-code/design.md](https://github.com/google-labs-code/design.md) | TypeScript | 28,789 | A format specification for communicating visual identity and design systems to coding agents. | `design-system` `ai-agents` `specification` `markdown` |
-| [karpathy/llm-council](https://github.com/karpathy/llm-council) | Python | 26,359 | A framework where multiple LLMs collaborate to answer complex questions. | `multi-agent` `llm` `python` `problem-solving` |
-| [bloc97/Anime4K](https://github.com/bloc97/Anime4K) | Jupyter Notebook | 21,616 | A high-quality real-time upscaler for anime video using neural networks. | `upscaling` `video-processing` `cnn` |
-| [w-okada/voice-changer](https://github.com/w-okada/voice-changer) | Python | 21,336 | A real-time AI voice changer supporting various models and low-latency conversion. | `voice-conversion` `real-time` `ai` `audio-processing` |
-| [mindverse/Second-Me](https://github.com/mindverse/Second-Me) | Python | 15,695 | A platform to train and deploy a personalized AI version of yourself. | `ai-agent` `digital-twin` `personal-ai` `python` |
-| [The-PR-Agent/pr-agent](https://github.com/The-PR-Agent/pr-agent) | Python | 15,681 | An AI-powered agent that automates pull request reviews and analysis. | `code-review` `git-automation` `llm` `dev-productivity` |
-| [tensorflow/tfjs-models](https://github.com/tensorflow/tfjs-models) | TypeScript | 14,813 | A collection of pre-trained machine learning models optimized for use in the browser. | `tensorflow-js` `machine-learning` `pretrained-models` `javascript` |
-| [openai/shap-e](https://github.com/openai/shap-e) | Python | 12,267 | A conditional generative model for creating 3D objects from text or image prompts. | `3d-generation` `generative-ai` `python` `openai` |
-| [blinkospace/blinko](https://github.com/blinkospace/blinko) | TypeScript | 11,181 | An open-source, self-hosted personal AI note-taking tool prioritizing user privacy. | `notes` `ai` `self-hosted` `privacy` |
-| [infinitered/nsfwjs](https://github.com/infinitered/nsfwjs) | TypeScript | 9,029 | A client-side library for detecting indecent content in images using machine learning. | `tensorflow-js` `content-moderation` `computer-vision` `javascript` |
-| [jaywalnut310/vits](https://github.com/jaywalnut310/vits) | Python | 7,903 | End-to-end text-to-speech model using variational autoencoders and adversarial learning. | `tts` `pytorch` `deep-learning` `speech` |
-| [MrLesk/Backlog.md](https://github.com/MrLesk/Backlog.md) | TypeScript | 7,324 | A markdown-based task management tool designed for collaboration between human developers and AI agents. | `agentic-ai` `project-management` `markdown` `git-workflow` |
-| [apple/corenet](https://github.com/apple/corenet) | Jupyter Notebook | 7,012 | Apple's library for training deep neural networks across various computer vision tasks. | `deep-learning` `neural-networks` `pytorch` `training` |
-| [ibelick/prompt-kit](https://github.com/ibelick/prompt-kit) | TypeScript | 3,148 | High-quality UI building blocks and components specifically designed for AI applications. | `ui-components` `react` `ai-interface` |
-| [notAI-tech/NudeNet](https://github.com/notAI-tech/NudeNet) | Python | 2,502 | A lightweight machine learning framework for nudity detection and content censorship. | `machine-learning` `object-detection` `nudity-detection` `python` |
+| [openai/whisper](https://github.com/openai/whisper) | Python | 112,803 | A robust, large-scale speech recognition model capable of multilingual transcription and translation. | `speech-recognition` `transcription` `ai` `python` |
+| [PaddlePaddle/PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) | Python | 92,764 | A multilingual OCR toolkit that converts images and PDFs into structured data for AI. | `ocr` `paddlepaddle` `computer-vision` |
+| [upscayl/upscayl](https://github.com/upscayl/upscayl) | TypeScript | 52,745 | A cross-platform desktop application for upscaling images using advanced AI models. | `image-upscaling` `ai` `desktop-app` `electron` |
+| [moeru-ai/airi](https://github.com/moeru-ai/airi) | TypeScript | 51,472 | Self-hosted AI companion capable of real-time voice chat and playing games like Minecraft. | `ai-companion` `vtuber` `voice-chat` |
+| [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) | TypeScript | 39,732 | A Model Context Protocol server implementation for browser automation using Playwright. | `mcp` `playwright` `browser-automation` |
+| [khoj-ai/khoj](https://github.com/khoj-ai/khoj) | Python | 38,146 | A self-hostable AI personal assistant that searches your documents and the web. | `ai-agent` `rag` `self-hosted` `search` |
+| [google-labs-code/design.md](https://github.com/google-labs-code/design.md) | TypeScript | 28,897 | A format specification for communicating visual identity and design systems to coding agents. | `design-system` `ai-agents` `specification` `markdown` |
+| [karpathy/llm-council](https://github.com/karpathy/llm-council) | Python | 26,614 | A framework where multiple LLMs collaborate to answer complex questions. | `multi-agent` `llm` `python` `problem-solving` |
+| [bloc97/Anime4K](https://github.com/bloc97/Anime4K) | Jupyter Notebook | 21,642 | A high-quality real-time upscaler for anime video using neural networks. | `upscaling` `video-processing` `cnn` |
+| [w-okada/voice-changer](https://github.com/w-okada/voice-changer) | Python | 21,390 | A real-time AI voice changer supporting various models and low-latency conversion. | `voice-conversion` `real-time` `ai` `audio-processing` |
+| [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) | — | 19,427 | A guide to help AI coding agents follow modern web development best practices. | `web-standards` `ai-agents` `best-practices` `documentation` |
+| [The-PR-Agent/pr-agent](https://github.com/The-PR-Agent/pr-agent) | Python | 16,264 | An AI-powered agent that automates pull request reviews and analysis. | `code-review` `git-automation` `llm` `dev-productivity` |
+| [mindverse/Second-Me](https://github.com/mindverse/Second-Me) | Python | 15,702 | A platform to train and deploy a personalized AI version of yourself. | `ai-agent` `digital-twin` `personal-ai` `python` |
+| [tensorflow/tfjs-models](https://github.com/tensorflow/tfjs-models) | TypeScript | 14,814 | A collection of pre-trained machine learning models optimized for use in the browser. | `tensorflow-js` `machine-learning` `pretrained-models` `javascript` |
+| [openai/shap-e](https://github.com/openai/shap-e) | Python | 12,266 | A conditional generative model for creating 3D objects from text or image prompts. | `3d-generation` `generative-ai` `python` `openai` |
+| [blinkospace/blinko](https://github.com/blinkospace/blinko) | TypeScript | 11,216 | An open-source, self-hosted personal AI note-taking tool prioritizing user privacy. | `notes` `ai` `self-hosted` `privacy` |
+| [infinitered/nsfwjs](https://github.com/infinitered/nsfwjs) | TypeScript | 9,031 | A client-side library for detecting indecent content in images using machine learning. | `tensorflow-js` `content-moderation` `computer-vision` `javascript` |
+| [jaywalnut310/vits](https://github.com/jaywalnut310/vits) | Python | 7,904 | End-to-end text-to-speech model using variational autoencoders and adversarial learning. | `tts` `pytorch` `deep-learning` `speech` |
+| [MrLesk/Backlog.md](https://github.com/MrLesk/Backlog.md) | TypeScript | 7,393 | A markdown-based task management tool designed for collaboration between human developers and AI agents. | `agentic-ai` `project-management` `markdown` `git-workflow` |
+| [apple/corenet](https://github.com/apple/corenet) | Jupyter Notebook | 7,013 | Apple's library for training deep neural networks across various computer vision tasks. | `deep-learning` `neural-networks` `pytorch` `training` |
+| [ibelick/prompt-kit](https://github.com/ibelick/prompt-kit) | TypeScript | 3,157 | High-quality UI building blocks and components specifically designed for AI applications. | `ui-components` `react` `ai-interface` |
+| [notAI-tech/NudeNet](https://github.com/notAI-tech/NudeNet) | Python | 2,509 | A lightweight machine learning framework for nudity detection and content censorship. | `machine-learning` `object-detection` `nudity-detection` `python` |
 | [civitai/sd_civitai_extension](https://github.com/civitai/sd_civitai_extension) | Python | 2,358 | Integrates Civitai model browsing and downloading directly into the Stable Diffusion Web UI. | `stable-diffusion` `civitai` `automatic1111` `extension` |
 | [adobe-research/custom-diffusion](https://github.com/adobe-research/custom-diffusion) | Python | 1,979 | Multi-concept customization for text-to-image diffusion models. | `diffusion` `text-to-image` `fine-tuning` |
-| [Equim-chan/Mortal](https://github.com/Equim-chan/Mortal) | Rust | 1,612 | A high-performance Riichi Mahjong AI powered by deep reinforcement learning and Rust. | `mahjong` `reinforcement-learning` `rust` `game-ai` |
+| [Equim-chan/Mortal](https://github.com/Equim-chan/Mortal) | Rust | 1,615 | A high-performance Riichi Mahjong AI powered by deep reinforcement learning and Rust. | `mahjong` `reinforcement-learning` `rust` `game-ai` |
 | [digital-standard/ThreeDPoseUnityBarracuda](https://github.com/digital-standard/ThreeDPoseUnityBarracuda) | C# | 1,517 | Unity sample project for real-time 3D pose estimation using the Barracuda inference engine. | `unity` `pose-estimation` `barracuda` |
-| [litagin02/Style-Bert-VITS2](https://github.com/litagin02/Style-Bert-VITS2) | Python | 1,410 | An enhanced Bert-VITS2 implementation for highly controllable and expressive text-to-speech synthesis. | `text-to-speech` `vits2` `voice-synthesis` |
-| [tomasz-tomczyk/crit](https://github.com/tomasz-tomczyk/crit) | Go | 1,286 | A CLI tool for providing human feedback and oversight to AI coding agents. | `ai-agents` `code-review` `cli` `agentic-coding` |
-| [tegnike/aituber-kit](https://github.com/tegnike/aituber-kit) | TypeScript | 1,145 | A web application for easily setting up and chatting with AI-powered characters. | `ai-character` `web-app` `chat` |
-| [ddPn08/Radiata](https://github.com/ddPn08/Radiata) | Python | 958 | A web interface for Stable Diffusion based on the diffusers library and TensorRT. | `stable-diffusion` `diffusers` `image-generation` |
+| [litagin02/Style-Bert-VITS2](https://github.com/litagin02/Style-Bert-VITS2) | Python | 1,412 | An enhanced Bert-VITS2 implementation for highly controllable and expressive text-to-speech synthesis. | `text-to-speech` `vits2` `voice-synthesis` |
+| [tomasz-tomczyk/crit](https://github.com/tomasz-tomczyk/crit) | Go | 1,310 | A CLI tool for providing human feedback and oversight to AI coding agents. | `ai-agents` `code-review` `cli` `agentic-coding` |
+| [tegnike/aituber-kit](https://github.com/tegnike/aituber-kit) | TypeScript | 1,147 | A web application for easily setting up and chatting with AI-powered characters. | `ai-character` `web-app` `chat` |
+| [ddPn08/Radiata](https://github.com/ddPn08/Radiata) | Python | 959 | A web interface for Stable Diffusion based on the diffusers library and TensorRT. | `stable-diffusion` `diffusers` `image-generation` |
 | [isletennos/MMVC_Trainer](https://github.com/isletennos/MMVC_Trainer) | Jupyter Notebook | 931 | Training tools for an AI-powered real-time voice changer system. | `voice-conversion` `ai-voice` `training` `machine-learning` |
-| [openai/openai-responses-starter-app](https://github.com/openai/openai-responses-starter-app) | TypeScript | 879 | A starter application for building projects using the OpenAI Responses API. | `openai` `starter-kit` `api` `ai-app` |
+| [openai/openai-responses-starter-app](https://github.com/openai/openai-responses-starter-app) | TypeScript | 882 | A starter application for building projects using the OpenAI Responses API. | `openai` `starter-kit` `api` `ai-app` |
 | [NVIDIA/mellotron](https://github.com/NVIDIA/mellotron) | Jupyter Notebook | 869 | A multispeaker voice synthesis model that can generate emotive and singing voices. | `voice-synthesis` `speech-ai` `pytorch` `nvidia` |
-| [nnsvs/nnsvs](https://github.com/nnsvs/nnsvs) | Python | 757 | Neural network-based singing voice synthesis library for research and development. | `singing-synthesis` `pytorch` `research` `dnn` |
+| [nnsvs/nnsvs](https://github.com/nnsvs/nnsvs) | Python | 758 | Neural network-based singing voice synthesis library for research and development. | `singing-synthesis` `pytorch` `research` `dnn` |
 | [lifemate-ai/embodied-claude](https://github.com/lifemate-ai/embodied-claude) | Python | 377 | A collection of MCP servers designed to provide physical embodiment capabilities to Claude. | `mcp` `claude` `robotics` `embodiment` |
 | [google-gemini/gemini-cli-action](https://github.com/google-gemini/gemini-cli-action) | JavaScript | 245 | GitHub Action for interacting with Google Gemini models via the command line. | `gemini` `github-actions` `cli` |
 | [oatsu-gh/ENUNU](https://github.com/oatsu-gh/ENUNU) | Python | 110 | A UTAU plugin that enables the use of NNSVS singing models. | `utau-plugin` `nnsvs` `singing-synthesis` |

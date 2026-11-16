@@ -1,21 +1,21 @@
 # ⭐ Stars Catalog Index
 
-**353** starred repositories by [`nyokinokonoko`](https://github.com/nyokinokonoko?tab=stars), organized by category.
+**355** starred repositories by [`nyokinokonoko`](https://github.com/nyokinokonoko?tab=stars), organized by category.
 
-_Last updated: 2026-11-09T15:28:41+00:00_
+_Last updated: 2026-11-16T15:06:04+00:00_
 
 ## Categories
 
 | Category | Count |
 | --- | --: |
-| [AI & LLM Tools](ai-llm-tools.md) | 41 |
+| [AI & LLM Tools](ai-llm-tools.md) | 42 |
 | [CLI & Terminal](cli-terminal.md) | 19 |
 | [System Monitoring](system-monitoring.md) | 12 |
 | [Self-Hosted Apps](self-hosted-apps.md) | 33 |
 | [Developer Tools](developer-tools.md) | 35 |
-| [Web & Frontend](web-frontend.md) | 34 |
-| [Mobile & Desktop Apps](mobile-desktop-apps.md) | 26 |
-| [Game Dev & Unity](game-dev-unity.md) | 58 |
+| [Web & Frontend](web-frontend.md) | 33 |
+| [Mobile & Desktop Apps](mobile-desktop-apps.md) | 27 |
+| [Game Dev & Unity](game-dev-unity.md) | 59 |
 | [Libraries & SDKs](libraries-sdks.md) | 40 |
 | [Security & Secrets](security-secrets.md) | 6 |
 | [Blogs, Themes & Static Sites](blogs-themes-static-sites.md) | 8 |
@@ -31,15 +31,17 @@ _Last updated: 2026-11-09T15:28:41+00:00_
 - **Python** — 43
 - **Swift** — 21
 - **Go** — 17
-- **—** — 14
+- **—** — 15
+- **C++** — 10
 - **Rust** — 9
-- **C++** — 9
 - **Jupyter Notebook** — 5
 - **Vue** — 5
 - **ShaderLab** — 5
 
 ## Recently starred (latest 15)
 
+- `2026-11-14` [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) — AI & LLM Tools
+- `2026-11-11` [CyberAgentGameEntertainment/UnityPerformanceTuningTips2026](https://github.com/CyberAgentGameEntertainment/UnityPerformanceTuningTips2026) — Game Dev & Unity
 - `2026-08-03` [arita-yuto/unity-buildlayout-viewer](https://github.com/arita-yuto/unity-buildlayout-viewer) — Game Dev & Unity
 - `2026-07-06` [tomasz-tomczyk/crit](https://github.com/tomasz-tomczyk/crit) — AI & LLM Tools
 - `2026-07-05` [MrLesk/Backlog.md](https://github.com/MrLesk/Backlog.md) — AI & LLM Tools
@@ -53,5 +55,3 @@ _Last updated: 2026-11-09T15:28:41+00:00_
 - `2026-06-19` [klaudiosinani/signale](https://github.com/klaudiosinani/signale) — Libraries & SDKs
 - `2026-06-19` [kennss/SiliconScope](https://github.com/kennss/SiliconScope) — System Monitoring
 - `2026-06-17` [reviewdog/reviewdog](https://github.com/reviewdog/reviewdog) — Developer Tools
-- `2026-06-13` [papra-hq/papra](https://github.com/papra-hq/papra) — Self-Hosted Apps
-- `2026-06-12` [voidauth/voidauth](https://github.com/voidauth/voidauth) — Security & Secrets

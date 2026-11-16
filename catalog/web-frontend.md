@@ -2,40 +2,39 @@
 
 _Frontend frameworks, UI component libraries, web design/dev tooling, and browser-based app building blocks._
 
-**34** repositories.
+**33** repositories.
 
 [← Back to index](README.md)
 
 | Repository | Language | ★ | Summary | Tags |
 | --- | --- | --: | --- | --- |
-| [twbs/bootstrap](https://github.com/twbs/bootstrap) | MDX | 175,023 | The world's most popular front-end open source toolkit for responsive web development. | `css-framework` `responsive-design` `frontend` `ui-kit` |
-| [vercel/next.js](https://github.com/vercel/next.js) | JavaScript | 143,435 | The leading React framework for building high-performance web applications with server-side rendering. | `react` `framework` `ssr` `serverless` |
-| [react/create-react-app](https://github.com/react/create-react-app) | JavaScript | 103,231 | The official tool to set up a modern React web application with one command. | `react` `build-tool` `boilerplate` `frontend` |
-| [strapi/strapi](https://github.com/strapi/strapi) | TypeScript | 73,447 | A leading open-source headless CMS for building customizable APIs and managing content. | `headless-cms` `api` `typescript` `backend-as-a-service` |
-| [airbnb/lottie-web](https://github.com/airbnb/lottie-web) | JavaScript | 32,387 | A library for rendering Adobe After Effects animations natively on the web using JSON. | `animation` `after-effects` `svg` `json` |
-| [transloadit/uppy](https://github.com/transloadit/uppy) | TypeScript | 31,065 | A modular, resumable file uploader for web browsers that integrates with various services. | `uploader` `file-upload` `javascript` `browser` |
-| [processing/p5.js](https://github.com/processing/p5.js) | JavaScript | 24,326 | A client-side JavaScript library for creative coding, art, and visual design on the web. | `creative-coding` `graphics` `canvas` `javascript` |
-| [mdbootstrap/mdb-ui-kit](https://github.com/mdbootstrap/mdb-ui-kit) | SCSS | 24,239 | A UI kit combining Bootstrap 5 with Material Design for web development. | `bootstrap` `ui-kit` `material-design` |
-| [t4t5/sweetalert](https://github.com/t4t5/sweetalert) | TypeScript | 22,238 | A beautiful and customizable replacement for standard JavaScript alert and popup dialogs. | `ui-components` `modal` `dialog` `javascript` |
-| [nostalgic-css/NES.css](https://github.com/nostalgic-css/NES.css) | SCSS | 21,854 | A NES-style CSS framework for creating retro 8-bit inspired web interfaces. | `css-framework` `retro` `nes-style` |
-| [FredKSchott/snowpack](https://github.com/FredKSchott/snowpack) | JavaScript | 19,264 | A lightweight frontend build tool that leverages native ESM for instant development unbundling. | `build-tool` `esm` `frontend` `bundler` |
-| [rjsf-team/react-jsonschema-form](https://github.com/rjsf-team/react-jsonschema-form) | TypeScript | 15,938 | A React component that automatically generates web forms from JSON Schema definitions. | `react` `json-schema` `forms` |
-| [primer/css](https://github.com/primer/css) | SCSS | 13,051 | The CSS implementation of GitHub's Primer design system for building consistent interfaces. | `design-system` `css` `github` `ui-components` |
-| [catdad/canvas-confetti](https://github.com/catdad/canvas-confetti) | JavaScript | 12,851 | A high-performance confetti animation library for web browsers using the Canvas API. | `animation` `canvas` `confetti` `javascript` |
-| [downshift-js/downshift](https://github.com/downshift-js/downshift) | JavaScript | 12,304 | Accessible React primitives for building autocomplete and dropdown components. | `react` `accessibility` `ui-primitives` |
-| [Templarian/MaterialDesign](https://github.com/Templarian/MaterialDesign) | — | 11,315 | A massive collection of community-driven Material Design icons for web and mobile. | `icons` `material-design` `svg` |
-| [Tokyo-Metro-Gov/covid19](https://github.com/Tokyo-Metro-Gov/covid19) | Vue | 6,168 | The official open-source website for the Tokyo Metropolitan Government's COVID-19 task force. | `vuejs` `dashboard` `public-data` `covid-19` |
+| [twbs/bootstrap](https://github.com/twbs/bootstrap) | MDX | 175,069 | The world's most popular front-end open source toolkit for responsive web development. | `css-framework` `responsive-design` `frontend` `ui-kit` |
+| [vercel/next.js](https://github.com/vercel/next.js) | JavaScript | 143,603 | The leading React framework for building high-performance web applications with server-side rendering. | `react` `framework` `ssr` `serverless` |
+| [react/create-react-app](https://github.com/react/create-react-app) | JavaScript | 103,229 | The official tool to set up a modern React web application with one command. | `react` `build-tool` `boilerplate` `frontend` |
+| [strapi/strapi](https://github.com/strapi/strapi) | TypeScript | 73,498 | A leading open-source headless CMS for building customizable APIs and managing content. | `headless-cms` `api` `typescript` `backend-as-a-service` |
+| [airbnb/lottie-web](https://github.com/airbnb/lottie-web) | JavaScript | 32,476 | A library for rendering Adobe After Effects animations natively on the web using JSON. | `animation` `after-effects` `svg` `json` |
+| [transloadit/uppy](https://github.com/transloadit/uppy) | TypeScript | 31,076 | A modular, resumable file uploader for web browsers that integrates with various services. | `uploader` `file-upload` `javascript` `browser` |
+| [processing/p5.js](https://github.com/processing/p5.js) | JavaScript | 24,370 | A client-side JavaScript library for creative coding, art, and visual design on the web. | `creative-coding` `graphics` `canvas` `javascript` |
+| [mdbootstrap/mdb-ui-kit](https://github.com/mdbootstrap/mdb-ui-kit) | SCSS | 24,235 | A UI kit combining Bootstrap 5 with Material Design for web development. | `bootstrap` `ui-kit` `material-design` |
+| [t4t5/sweetalert](https://github.com/t4t5/sweetalert) | TypeScript | 22,234 | A beautiful and customizable replacement for standard JavaScript alert and popup dialogs. | `ui-components` `modal` `dialog` `javascript` |
+| [nostalgic-css/NES.css](https://github.com/nostalgic-css/NES.css) | SCSS | 21,859 | A NES-style CSS framework for creating retro 8-bit inspired web interfaces. | `css-framework` `retro` `nes-style` |
+| [FredKSchott/snowpack](https://github.com/FredKSchott/snowpack) | JavaScript | 19,263 | A lightweight frontend build tool that leverages native ESM for instant development unbundling. | `build-tool` `esm` `frontend` `bundler` |
+| [rjsf-team/react-jsonschema-form](https://github.com/rjsf-team/react-jsonschema-form) | TypeScript | 15,943 | A React component that automatically generates web forms from JSON Schema definitions. | `react` `json-schema` `forms` |
+| [primer/css](https://github.com/primer/css) | SCSS | 13,055 | The CSS implementation of GitHub's Primer design system for building consistent interfaces. | `design-system` `css` `github` `ui-components` |
+| [catdad/canvas-confetti](https://github.com/catdad/canvas-confetti) | JavaScript | 12,863 | A high-performance confetti animation library for web browsers using the Canvas API. | `animation` `canvas` `confetti` `javascript` |
+| [downshift-js/downshift](https://github.com/downshift-js/downshift) | JavaScript | 12,301 | Accessible React primitives for building autocomplete and dropdown components. | `react` `accessibility` `ui-primitives` |
+| [Templarian/MaterialDesign](https://github.com/Templarian/MaterialDesign) | — | 11,317 | A massive collection of community-driven Material Design icons for web and mobile. | `icons` `material-design` `svg` |
+| [Tokyo-Metro-Gov/covid19](https://github.com/Tokyo-Metro-Gov/covid19) | Vue | 6,170 | The official open-source website for the Tokyo Metropolitan Government's COVID-19 task force. | `vuejs` `dashboard` `public-data` `covid-19` |
 | [nagix/mini-tokyo-3d](https://github.com/nagix/mini-tokyo-3d) | JavaScript | 4,261 | A real-time 3D digital map visualizing Tokyo's public transport system. | `3d-map` `visualization` `tokyo` |
-| [bemusic/bemuse](https://github.com/bemusic/bemuse) | TypeScript | 1,255 | A web-based rhythm action game built with modern HTML5 and React technologies. | `rhythm-game` `pixi-js` `web-game` |
-| [fontworks-fonts/Klee](https://github.com/fontworks-fonts/Klee) | Python | 1,111 | A high-quality Japanese font with a clean, handwritten aesthetic. | `typography` `fonts` `japanese` `handwriting` |
+| [bemusic/bemuse](https://github.com/bemusic/bemuse) | TypeScript | 1,256 | A web-based rhythm action game built with modern HTML5 and React technologies. | `rhythm-game` `pixi-js` `web-game` |
+| [fontworks-fonts/Klee](https://github.com/fontworks-fonts/Klee) | Python | 1,112 | A high-quality Japanese font with a clean, handwritten aesthetic. | `typography` `fonts` `japanese` `handwriting` |
 | [mantinedev/next-pages-template](https://github.com/mantinedev/next-pages-template) | TypeScript | 511 | A starter template for Next.js using the Pages router and Mantine UI. | `nextjs` `mantine` `react-template` |
-| [fontworks-fonts/DotGothic16](https://github.com/fontworks-fonts/DotGothic16) | Python | 502 | A pixel-art style Gothic font file available via Google Fonts. | `typography` `fonts` `japanese` `google-fonts` |
-| [software-mansion-labs/react-native-bottom-sheet](https://github.com/software-mansion-labs/react-native-bottom-sheet) | Kotlin | 452 | A highly performant and customizable bottom sheet component for React Native. | `react-native` `ui-components` `mobile-dev` `bottom-sheet` |
-| [JLyne/LiveAtlas](https://github.com/JLyne/LiveAtlas) | TypeScript | 382 | Modern web frontend for Minecraft map plugins like Dynmap and Squaremap. | `minecraft` `map-viewer` `dynmap` `vue` |
+| [fontworks-fonts/DotGothic16](https://github.com/fontworks-fonts/DotGothic16) | Python | 503 | A pixel-art style Gothic font file available via Google Fonts. | `typography` `fonts` `japanese` `google-fonts` |
+| [JLyne/LiveAtlas](https://github.com/JLyne/LiveAtlas) | TypeScript | 384 | Modern web frontend for Minecraft map plugins like Dynmap and Squaremap. | `minecraft` `map-viewer` `dynmap` `vue` |
 | [fontworks-fonts/RocknRoll](https://github.com/fontworks-fonts/RocknRoll) | Python | 303 | A dynamic and rhythmic Japanese font file available via Google Fonts. | `typography` `fonts` `japanese` `google-fonts` |
 | [fontworks-fonts/Rampart](https://github.com/fontworks-fonts/Rampart) | Python | 227 | A blocky, 3D-effect Japanese display font for bold headlines. | `typography` `fonts` `japanese` `display-font` |
 | [fontworks-fonts/Stick](https://github.com/fontworks-fonts/Stick) | Python | 206 | A straight-line based Japanese font file available via Google Fonts. | `typography` `fonts` `japanese` `google-fonts` |
-| [yamatoiizuka/gen-interface-jp](https://github.com/yamatoiizuka/gen-interface-jp) | Python | 196 | A typeface that harmonizes the Inter font with Noto Sans JP for better readability. | `typography` `font` `japanese` `design` |
+| [yamatoiizuka/gen-interface-jp](https://github.com/yamatoiizuka/gen-interface-jp) | Python | 197 | A typeface that harmonizes the Inter font with Noto Sans JP for better readability. | `typography` `font` `japanese` `design` |
 | [feles-ao42/EVA_countdown](https://github.com/feles-ao42/EVA_countdown) | CSS | 152 | A countdown timer styled after the Evangelion anime interface using CSS. | `css` `countdown` `evangelion` `ui-design` |
 | [SSShooter/PSN-node-displayer](https://github.com/SSShooter/PSN-node-displayer) | Vue | 26 | A Vue-based tool to display PlayStation Network trophies on the web. | `playstation` `vue` `trophy-display` |
 | [mantinedev/mantine-cra-template](https://github.com/mantinedev/mantine-cra-template) | TypeScript | 15 | A Create React App template integrated with the Mantine component library. | `react` `mantine` `cra` |

@@ -1,8 +1,8 @@
 # ⭐ Stars Catalog Index
 
-**355** starred repositories by [`nyokinokonoko`](https://github.com/nyokinokonoko?tab=stars), organized by category.
+**356** starred repositories by [`nyokinokonoko`](https://github.com/nyokinokonoko?tab=stars), organized by category.
 
-_Last updated: 2026-11-16T15:06:04+00:00_
+_Last updated: 2026-11-23T17:35:31+00:00_
 
 ## Categories
 
@@ -15,7 +15,7 @@ _Last updated: 2026-11-16T15:06:04+00:00_
 | [Developer Tools](developer-tools.md) | 35 |
 | [Web & Frontend](web-frontend.md) | 33 |
 | [Mobile & Desktop Apps](mobile-desktop-apps.md) | 27 |
-| [Game Dev & Unity](game-dev-unity.md) | 59 |
+| [Game Dev & Unity](game-dev-unity.md) | 60 |
 | [Libraries & SDKs](libraries-sdks.md) | 40 |
 | [Security & Secrets](security-secrets.md) | 6 |
 | [Blogs, Themes & Static Sites](blogs-themes-static-sites.md) | 8 |
@@ -25,9 +25,9 @@ _Last updated: 2026-11-16T15:06:04+00:00_
 
 ## Top languages
 
-- **TypeScript** — 69
-- **JavaScript** — 58
-- **C#** — 55
+- **TypeScript** — 70
+- **JavaScript** — 59
+- **C#** — 56
 - **Python** — 43
 - **Swift** — 21
 - **Go** — 17
@@ -40,6 +40,7 @@ _Last updated: 2026-11-16T15:06:04+00:00_
 
 ## Recently starred (latest 15)
 
+- `2026-11-17` [Unity-Technologies/BagelExpress](https://github.com/Unity-Technologies/BagelExpress) — Game Dev & Unity
 - `2026-11-14` [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) — AI & LLM Tools
 - `2026-11-11` [CyberAgentGameEntertainment/UnityPerformanceTuningTips2026](https://github.com/CyberAgentGameEntertainment/UnityPerformanceTuningTips2026) — Game Dev & Unity
 - `2026-08-03` [arita-yuto/unity-buildlayout-viewer](https://github.com/arita-yuto/unity-buildlayout-viewer) — Game Dev & Unity
@@ -54,4 +55,3 @@ _Last updated: 2026-11-16T15:06:04+00:00_
 - `2026-06-19` [exelban/stats](https://github.com/exelban/stats) — System Monitoring
 - `2026-06-19` [klaudiosinani/signale](https://github.com/klaudiosinani/signale) — Libraries & SDKs
 - `2026-06-19` [kennss/SiliconScope](https://github.com/kennss/SiliconScope) — System Monitoring
-- `2026-06-17` [reviewdog/reviewdog](https://github.com/reviewdog/reviewdog) — Developer Tools

@@ -1,8 +1,8 @@
 # ⭐ Stars Catalog Index
 
-**356** starred repositories by [`nyokinokonoko`](https://github.com/nyokinokonoko?tab=stars), organized by category.
+**357** starred repositories by [`nyokinokonoko`](https://github.com/nyokinokonoko?tab=stars), organized by category.
 
-_Last updated: 2026-11-23T17:35:31+00:00_
+_Last updated: 2026-11-30T18:37:03+00:00_
 
 ## Categories
 
@@ -11,7 +11,7 @@ _Last updated: 2026-11-23T17:35:31+00:00_
 | [AI & LLM Tools](ai-llm-tools.md) | 42 |
 | [CLI & Terminal](cli-terminal.md) | 19 |
 | [System Monitoring](system-monitoring.md) | 12 |
-| [Self-Hosted Apps](self-hosted-apps.md) | 33 |
+| [Self-Hosted Apps](self-hosted-apps.md) | 34 |
 | [Developer Tools](developer-tools.md) | 35 |
 | [Web & Frontend](web-frontend.md) | 33 |
 | [Mobile & Desktop Apps](mobile-desktop-apps.md) | 27 |
@@ -25,7 +25,7 @@ _Last updated: 2026-11-23T17:35:31+00:00_
 
 ## Top languages
 
-- **TypeScript** — 70
+- **TypeScript** — 71
 - **JavaScript** — 59
 - **C#** — 56
 - **Python** — 43
@@ -40,6 +40,7 @@ _Last updated: 2026-11-23T17:35:31+00:00_
 
 ## Recently starred (latest 15)
 
+- `2026-11-27` [crowi/crowi](https://github.com/crowi/crowi) — Self-Hosted Apps
 - `2026-11-17` [Unity-Technologies/BagelExpress](https://github.com/Unity-Technologies/BagelExpress) — Game Dev & Unity
 - `2026-11-14` [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) — AI & LLM Tools
 - `2026-11-11` [CyberAgentGameEntertainment/UnityPerformanceTuningTips2026](https://github.com/CyberAgentGameEntertainment/UnityPerformanceTuningTips2026) — Game Dev & Unity
@@ -54,4 +55,3 @@ _Last updated: 2026-11-23T17:35:31+00:00_
 - `2026-06-25` [google-labs-code/design.md](https://github.com/google-labs-code/design.md) — AI & LLM Tools
 - `2026-06-19` [exelban/stats](https://github.com/exelban/stats) — System Monitoring
 - `2026-06-19` [klaudiosinani/signale](https://github.com/klaudiosinani/signale) — Libraries & SDKs
-- `2026-06-19` [kennss/SiliconScope](https://github.com/kennss/SiliconScope) — System Monitoring

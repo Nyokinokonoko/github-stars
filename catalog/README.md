@@ -2,7 +2,7 @@
 
 **357** starred repositories by [`nyokinokonoko`](https://github.com/nyokinokonoko?tab=stars), organized by category.
 
-_Last updated: 2026-11-30T18:37:03+00:00_
+_Last updated: 2026-12-07T18:42:14+00:00_
 
 ## Categories
 
@@ -25,15 +25,15 @@ _Last updated: 2026-11-30T18:37:03+00:00_
 
 ## Top languages
 
-- **TypeScript** — 71
-- **JavaScript** — 59
+- **TypeScript** — 72
+- **JavaScript** — 57
 - **C#** — 56
 - **Python** — 43
 - **Swift** — 21
 - **Go** — 17
 - **—** — 15
 - **C++** — 10
-- **Rust** — 9
+- **Rust** — 10
 - **Jupyter Notebook** — 5
 - **Vue** — 5
 - **ShaderLab** — 5

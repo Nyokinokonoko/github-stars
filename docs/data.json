@@ -1,7 +1,7 @@
 {
   "meta": {
     "user": "nyokinokonoko",
-    "generated_at": "2026-12-15T00:50:31+00:00",
+    "generated_at": "2026-12-21T14:29:50+00:00",
     "count": 357,
     "model": "google/gemini-3-flash-preview"
   },
@@ -12,7 +12,7 @@
       "description": "A collective list of free APIs",
       "summary": "A comprehensive collective list of free APIs for use in software development.",
       "language": "Python",
-      "stars": 504855,
+      "stars": 505769,
       "tags": [
         "api",
         "dataset",
@@ -27,7 +27,7 @@
       "description": "A list of Free Software network services and web applications which can be hosted on your own servers",
       "summary": "A comprehensive curated list of free software network services and web applications for self-hosting.",
       "language": "",
-      "stars": 346267,
+      "stars": 348410,
       "tags": [
         "self-hosted",
         "awesome-list",
@@ -43,7 +43,7 @@
       "description": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
       "summary": "A comprehensive curated list of Python frameworks, libraries, and software.",
       "language": "Python",
-      "stars": 340142,
+      "stars": 341479,
       "tags": [
         "python",
         "awesome-list",
@@ -58,7 +58,7 @@
       "description": "A feature-rich command-line audio/video downloader",
       "summary": "A powerful command-line utility for downloading audio and video from thousands of websites.",
       "language": "Python",
-      "stars": 215560,
+      "stars": 217228,
       "tags": [
         "downloader",
         "video",
@@ -74,7 +74,7 @@
       "description": "📝 Algorithms and data structures implemented in JavaScript with explanations and links to further readings",
       "summary": "A comprehensive collection of algorithms and data structures implemented in JavaScript with explanations.",
       "language": "JavaScript",
-      "stars": 196764,
+      "stars": 196762,
       "tags": [
         "algorithms",
         "data-structures",
@@ -90,7 +90,7 @@
       "description": "Visual Studio Code",
       "summary": "A powerful, extensible code editor developed by Microsoft for various programming languages.",
       "language": "TypeScript",
-      "stars": 195561,
+      "stars": 194615,
       "tags": [
         "editor",
         "ide",
@@ -106,7 +106,7 @@
       "description": "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.",
       "summary": "A popular community-driven framework for managing Zsh configurations with extensive plugins and themes.",
       "language": "Shell",
-      "stars": 191205,
+      "stars": 191450,
       "tags": [
         "zsh",
         "shell",
@@ -122,7 +122,7 @@
       "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
       "summary": "The world's most popular front-end open source toolkit for responsive web development.",
       "language": "JavaScript",
-      "stars": 175196,
+      "stars": 175223,
       "tags": [
         "css-framework",
         "responsive-design",
@@ -138,7 +138,7 @@
       "description": "Display and control your Android device",
       "summary": "A high-performance tool to display and control Android devices from a desktop.",
       "language": "C",
-      "stars": 157791,
+      "stars": 158742,
       "tags": [
         "android-mirroring",
         "screen-sharing",
@@ -153,7 +153,7 @@
       "description": "The React Framework",
       "summary": "The leading React framework for building high-performance web applications with server-side rendering.",
       "language": "JavaScript",
-      "stars": 144022,
+      "stars": 144096,
       "tags": [
         "react",
         "framework",
@@ -169,7 +169,7 @@
       "description": "High performance self-hosted photo and video management solution.",
       "summary": "High-performance self-hosted solution for managing and backing up photos and videos.",
       "language": "TypeScript",
-      "stars": 121458,
+      "stars": 123366,
       "tags": [
         "photo-management",
         "backup",
@@ -184,7 +184,7 @@
       "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
       "summary": "A robust, large-scale speech recognition model capable of multilingual transcription and translation.",
       "language": "Python",
-      "stars": 114743,
+      "stars": 115252,
       "tags": [
         "speech-recognition",
         "transcription",
@@ -200,7 +200,7 @@
       "description": "Promise based HTTP client for the browser and node.js",
       "summary": "A popular promise-based HTTP client for the browser and Node.js environments.",
       "language": "JavaScript",
-      "stars": 109396,
+      "stars": 109515,
       "tags": [
         "http-client",
         "javascript",
@@ -211,28 +211,12 @@
       "starred_at": "2021-01-14T19:26:59Z"
     },
     {
-      "full_name": "Anduin2017/HowToCook",
-      "url": "https://github.com/Anduin2017/HowToCook",
-      "description": "Programmer's guide about how to cook at home.",
-      "summary": "A comprehensive guide and cookbook specifically written for programmers learning to cook.",
-      "language": "",
-      "stars": 104800,
-      "tags": [
-        "cookbook",
-        "recipes",
-        "guide",
-        "cooking"
-      ],
-      "category": "Learning & Reference",
-      "starred_at": "2025-01-07T15:18:12Z"
-    },
-    {
       "full_name": "localsend/localsend",
       "url": "https://github.com/localsend/localsend",
       "description": "An open-source cross-platform alternative to AirDrop",
       "summary": "An open-source, cross-platform tool for sharing files and messages over a local network.",
       "language": "Dart",
-      "stars": 103936,
+      "stars": 105320,
       "tags": [
         "file-sharing",
         "cross-platform",
@@ -243,12 +227,28 @@
       "starred_at": "2024-11-09T17:52:28Z"
     },
     {
+      "full_name": "Anduin2017/HowToCook",
+      "url": "https://github.com/Anduin2017/HowToCook",
+      "description": "Programmer's guide about how to cook at home.",
+      "summary": "A comprehensive guide and cookbook specifically written for programmers learning to cook.",
+      "language": "",
+      "stars": 104971,
+      "tags": [
+        "cookbook",
+        "recipes",
+        "guide",
+        "cooking"
+      ],
+      "category": "Learning & Reference",
+      "starred_at": "2025-01-07T15:18:12Z"
+    },
+    {
       "full_name": "react/create-react-app",
       "url": "https://github.com/react/create-react-app",
       "description": "Set up a modern web app by running one command.",
       "summary": "The official tool to set up a modern React web application with one command.",
       "language": "JavaScript",
-      "stars": 103190,
+      "stars": 103188,
       "tags": [
         "react",
         "build-tool",
@@ -264,7 +264,7 @@
       "description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. ",
       "summary": "A framework for reliable end-to-end testing and automation across all modern web browsers.",
       "language": "TypeScript",
-      "stars": 102522,
+      "stars": 103045,
       "tags": [
         "testing",
         "automation",
@@ -280,7 +280,7 @@
       "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
       "summary": "An extremely fast all-in-one JavaScript runtime, package manager, and bundler.",
       "language": "Rust",
-      "stars": 97300,
+      "stars": 97512,
       "tags": [
         "runtime",
         "javascript",
@@ -296,7 +296,7 @@
       "description": "A fancy self-hosted monitoring tool",
       "summary": "A self-hosted monitoring tool with a beautiful UI for tracking service uptime.",
       "language": "JavaScript",
-      "stars": 95558,
+      "stars": 95771,
       "tags": [
         "monitoring",
         "uptime",
@@ -312,7 +312,7 @@
       "description": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.",
       "summary": "A multilingual OCR toolkit that converts images and PDFs into structured data for AI.",
       "language": "Python",
-      "stars": 94447,
+      "stars": 94784,
       "tags": [
         "ocr",
         "paddlepaddle",
@@ -327,7 +327,7 @@
       "description": "VS Code in the browser",
       "summary": "A platform that allows you to run VS Code in any browser on any machine.",
       "language": "TypeScript",
-      "stars": 80083,
+      "stars": 80131,
       "tags": [
         "vscode",
         "ide",
@@ -343,7 +343,7 @@
       "description": ":zap: Dynamically generated stats for your github readmes",
       "summary": "Dynamically generated statistics cards for GitHub profile readmes.",
       "language": "JavaScript",
-      "stars": 79842,
+      "stars": 79837,
       "tags": [
         "github",
         "readme",
@@ -358,7 +358,7 @@
       "description": "Dear ImGui: Bloat-free Graphical User interface for C++ with minimal dependencies",
       "summary": "A bloat-free immediate mode graphical user interface library for C++.",
       "language": "C++",
-      "stars": 77487,
+      "stars": 77571,
       "tags": [
         "gui",
         "cpp",
@@ -374,7 +374,7 @@
       "description": "🚀 Strapi is the leading open-source headless CMS. It’s 100% JavaScript/TypeScript, fully customizable, and developer-first.",
       "summary": "A leading open-source headless CMS for building customizable APIs and managing content.",
       "language": "TypeScript",
-      "stars": 73629,
+      "stars": 73625,
       "tags": [
         "headless-cms",
         "api",
@@ -385,27 +385,12 @@
       "starred_at": "2022-10-02T23:45:33Z"
     },
     {
-      "full_name": "protocolbuffers/protobuf",
-      "url": "https://github.com/protocolbuffers/protobuf",
-      "description": "Protocol Buffers - Google's data interchange format",
-      "summary": "Google's language-neutral, platform-neutral, extensible mechanism for serializing structured data.",
-      "language": "C++",
-      "stars": 72225,
-      "tags": [
-        "serialization",
-        "rpc",
-        "data-interchange"
-      ],
-      "category": "Libraries & SDKs",
-      "starred_at": "2025-07-12T07:28:23Z"
-    },
-    {
       "full_name": "LadybirdBrowser/ladybird",
       "url": "https://github.com/LadybirdBrowser/ladybird",
       "description": "Truly independent web browser",
       "summary": "A brand new, truly independent web browser and engine built from scratch.",
       "language": "Rust",
-      "stars": 71730,
+      "stars": 72544,
       "tags": [
         "browser",
         "c-plus-plus",
@@ -415,12 +400,27 @@
       "starred_at": "2025-04-02T16:16:32Z"
     },
     {
+      "full_name": "protocolbuffers/protobuf",
+      "url": "https://github.com/protocolbuffers/protobuf",
+      "description": "Protocol Buffers - Google's data interchange format",
+      "summary": "Google's language-neutral, platform-neutral, extensible mechanism for serializing structured data.",
+      "language": "C++",
+      "stars": 72255,
+      "tags": [
+        "serialization",
+        "rpc",
+        "data-interchange"
+      ],
+      "category": "Libraries & SDKs",
+      "starred_at": "2025-07-12T07:28:23Z"
+    },
+    {
       "full_name": "sindresorhus/awesome-nodejs",
       "url": "https://github.com/sindresorhus/awesome-nodejs",
       "description": ":zap: Delightful Node.js packages and resources [BECAUSE OF TOO MUCH SPAM AND LOW-QUALITY SUBMISSIONS, SUBMISSIONS ARE PAUSED TEMPORARILY]",
       "summary": "A curated list of essential Node.js packages, frameworks, and learning materials.",
       "language": "",
-      "stars": 67818,
+      "stars": 67887,
       "tags": [
         "nodejs",
         "javascript",
@@ -450,7 +450,7 @@
       "description": "Scrapy, a fast high-level web crawling & scraping framework for Python.",
       "summary": "A high-level web crawling and scraping framework for Python developers.",
       "language": "Python",
-      "stars": 65894,
+      "stars": 65969,
       "tags": [
         "python",
         "web-scraping",
@@ -465,7 +465,7 @@
       "description": "Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share.",
       "summary": "A lightweight, self-hosted note-taking solution for quick capture and markdown-native organization.",
       "language": "Go",
-      "stars": 65089,
+      "stars": 65232,
       "tags": [
         "note-taking",
         "markdown",
@@ -481,7 +481,7 @@
       "description": "The Free Software Media System - Server Backend & API",
       "summary": "A free software media system for managing and streaming your own media collection.",
       "language": "C#",
-      "stars": 60517,
+      "stars": 60760,
       "tags": [
         "media-server",
         "streaming",
@@ -497,7 +497,7 @@
       "description": "Rich is a Python library for rich text and beautiful formatting in the terminal.",
       "summary": "A Python library for rich text, tables, and beautiful formatting in the terminal.",
       "language": "Python",
-      "stars": 58060,
+      "stars": 58131,
       "tags": [
         "python",
         "tui",
@@ -513,7 +513,7 @@
       "description": "🚀✨ Help beginners to contribute to open source projects",
       "summary": "A hands-on tutorial to help beginners make their first contribution to open source.",
       "language": "",
-      "stars": 57175,
+      "stars": 57268,
       "tags": [
         "open-source",
         "tutorial",
@@ -529,7 +529,7 @@
       "description": "🆙 Upscayl - #1 Free and Open Source AI Image Upscaler for Linux, MacOS and Windows.",
       "summary": "A cross-platform desktop application for upscaling images using advanced AI models.",
       "language": "TypeScript",
-      "stars": 54348,
+      "stars": 54677,
       "tags": [
         "image-upscaling",
         "ai",
@@ -545,7 +545,7 @@
       "description": "The personal finance app for everyone",
       "summary": "An open-source personal finance and wealth management application for tracking net worth.",
       "language": "Ruby",
-      "stars": 54156,
+      "stars": 54149,
       "tags": [
         "finance",
         "personal-finance",
@@ -561,7 +561,7 @@
       "description": "💖🧸 Self hosted, you-owned Grok Companion, a container of souls of waifu, cyber livings to bring them into our worlds, wishing to achieve Neuro-sama's altitude. Capable of realtime voice chat, Minecraft, Factorio playing. Web / macOS / Windows supported.",
       "summary": "Self-hosted AI companion capable of real-time voice chat and playing games like Minecraft.",
       "language": "TypeScript",
-      "stars": 52354,
+      "stars": 52501,
       "tags": [
         "ai-companion",
         "vtuber",
@@ -576,7 +576,7 @@
       "description": "⏰ Day.js 2kB immutable date-time library alternative to Moment.js with the same modern API",
       "summary": "A minimalist 2kB JavaScript library for parsing, validating, and formatting dates.",
       "language": "JavaScript",
-      "stars": 48620,
+      "stars": 48618,
       "tags": [
         "javascript",
         "date-time",
@@ -592,7 +592,7 @@
       "description": "Portable file server with accelerated resumable uploads, dedup, WebDAV, SFTP, FTP, TFTP, zeroconf, media indexer, thumbnails++ all in one file",
       "summary": "Portable multi-protocol file server supporting resumable uploads, media indexing, and thumbnails.",
       "language": "Python",
-      "stars": 47635,
+      "stars": 47701,
       "tags": [
         "file-server",
         "webdav",
@@ -607,7 +607,7 @@
       "description": "The modern video player for macOS.",
       "summary": "A modern, open-source video player designed specifically for macOS using Swift.",
       "language": "Swift",
-      "stars": 47534,
+      "stars": 47622,
       "tags": [
         "macos",
         "video-player",
@@ -623,7 +623,7 @@
       "description": "A powerful little TUI framework 🏗",
       "summary": "A powerful Go framework for building terminal user interface applications using functional paradigms.",
       "language": "Go",
-      "stars": 46088,
+      "stars": 46161,
       "tags": [
         "go",
         "tui",
@@ -639,7 +639,7 @@
       "description": "A tool for writing better scripts",
       "summary": "A tool for writing better shell scripts using JavaScript and Node.js.",
       "language": "JavaScript",
-      "stars": 45892,
+      "stars": 45902,
       "tags": [
         "scripting",
         "javascript",
@@ -654,7 +654,7 @@
       "description": "✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and CSV into interactive graphs.",
       "summary": "Visualizes JSON, YAML, and CSV data into interactive, easy-to-read graphs.",
       "language": "TypeScript",
-      "stars": 44725,
+      "stars": 44730,
       "tags": [
         "visualization",
         "json",
@@ -670,7 +670,7 @@
       "description": "macOS system monitor in your menu bar",
       "summary": "A comprehensive macOS system monitor that lives in the menu bar.",
       "language": "Swift",
-      "stars": 44023,
+      "stars": 44159,
       "tags": [
         "macos",
         "menubar",
@@ -686,7 +686,7 @@
       "description": "aria2 is a lightweight multi-protocol & multi-source, cross platform download utility operated in command-line. It supports HTTP/HTTPS, FTP, SFTP, BitTorrent and Metalink.",
       "summary": "A lightweight multi-protocol command-line download utility supporting HTTP, FTP, and BitTorrent.",
       "language": "C++",
-      "stars": 43818,
+      "stars": 43869,
       "tags": [
         "downloader",
         "bittorrent",
@@ -701,7 +701,7 @@
       "description": "Playwright MCP server",
       "summary": "A Model Context Protocol server implementation for browser automation using Playwright.",
       "language": "TypeScript",
-      "stars": 41031,
+      "stars": 41298,
       "tags": [
         "mcp",
         "playwright",
@@ -716,7 +716,7 @@
       "description": "The open-source communication infrastructure for agents and products",
       "summary": "Open-source notification infrastructure for managing email, SMS, and push alerts across products.",
       "language": "TypeScript",
-      "stars": 40514,
+      "stars": 40526,
       "tags": [
         "notifications",
         "infrastructure",
@@ -732,7 +732,7 @@
       "description": "A self-hosted dashboard that puts all your feeds in one place",
       "summary": "A unified self-hosted dashboard for monitoring feeds, RSS, and various web services.",
       "language": "Go",
-      "stars": 38660,
+      "stars": 38739,
       "tags": [
         "dashboard",
         "rss-reader",
@@ -745,10 +745,10 @@
     {
       "full_name": "khoj-ai/khoj",
       "url": "https://github.com/khoj-ai/khoj",
-      "description": "Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal, autonomous AI (gpt, claude, gemini, llama, qwen, mistral). Get started - free.",
+      "description": "Your private AI second brain. Get answers from the web and your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal AI (gpt, claude, gemini, deepseek, kimi)",
       "summary": "A self-hostable AI personal assistant that searches your documents and the web.",
       "language": "Python",
-      "stars": 38445,
+      "stars": 38512,
       "tags": [
         "ai-agent",
         "rag",
@@ -764,7 +764,7 @@
       "description": "Virtual machines for iOS and macOS",
       "summary": "A full-featured system emulator and virtual machine host for iOS and macOS.",
       "language": "Swift",
-      "stars": 37328,
+      "stars": 37420,
       "tags": [
         "virtualization",
         "ios",
@@ -780,7 +780,7 @@
       "description": "Best and simplest tool for website change detection, web page monitoring, and website change alerts. Perfect for tracking content changes, price drops, restock alerts, and website defacement monitoring— MCP included! all for free or enjoy our SaaS plan!",
       "summary": "Self-hosted tool for monitoring website changes, price drops, and restock notifications.",
       "language": "Python",
-      "stars": 36422,
+      "stars": 36569,
       "tags": [
         "monitoring",
         "web-alerts",
@@ -795,7 +795,7 @@
       "description": "Send push notifications to your phone or desktop using PUT/POST",
       "summary": "Send push notifications to desktop or mobile via simple HTTP PUT/POST requests.",
       "language": "Go",
-      "stars": 36109,
+      "stars": 36239,
       "tags": [
         "notifications",
         "push-service",
@@ -811,7 +811,7 @@
       "description": "A monitor of resources",
       "summary": "A stylish and interactive terminal-based resource monitor for CPU, memory, and disks.",
       "language": "C++",
-      "stars": 35740,
+      "stars": 35803,
       "tags": [
         "tui",
         "resource-monitor",
@@ -827,7 +827,7 @@
       "description": "🐢 A collection of awesome browser-side  JavaScript libraries, resources and shiny things.",
       "summary": "A collection of popular browser-side JavaScript libraries and development resources.",
       "language": "",
-      "stars": 35033,
+      "stars": 35031,
       "tags": [
         "javascript",
         "frontend",
@@ -837,28 +837,12 @@
       "starred_at": "2021-02-18T01:49:55Z"
     },
     {
-      "full_name": "TheAlgorithms/JavaScript",
-      "url": "https://github.com/TheAlgorithms/JavaScript",
-      "description": "Algorithms and Data Structures implemented in JavaScript for beginners, following best practices.",
-      "summary": "A comprehensive collection of algorithms and data structures implemented in JavaScript for educational purposes.",
-      "language": "JavaScript",
-      "stars": 34287,
-      "tags": [
-        "algorithms",
-        "data-structures",
-        "javascript",
-        "education"
-      ],
-      "category": "Learning & Reference",
-      "starred_at": "2021-01-14T19:26:37Z"
-    },
-    {
       "full_name": "Infisical/infisical",
       "url": "https://github.com/Infisical/infisical",
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "summary": "An open-source platform for managing secrets, certificates, and privileged access.",
       "language": "TypeScript",
-      "stars": 34110,
+      "stars": 34363,
       "tags": [
         "secrets",
         "pki",
@@ -869,12 +853,28 @@
       "starred_at": "2025-10-07T09:54:35Z"
     },
     {
+      "full_name": "TheAlgorithms/JavaScript",
+      "url": "https://github.com/TheAlgorithms/JavaScript",
+      "description": "Algorithms and Data Structures implemented in JavaScript for beginners, following best practices.",
+      "summary": "A comprehensive collection of algorithms and data structures implemented in JavaScript for educational purposes.",
+      "language": "JavaScript",
+      "stars": 34280,
+      "tags": [
+        "algorithms",
+        "data-structures",
+        "javascript",
+        "education"
+      ],
+      "category": "Learning & Reference",
+      "starred_at": "2021-01-14T19:26:37Z"
+    },
+    {
       "full_name": "airbnb/lottie-web",
       "url": "https://github.com/airbnb/lottie-web",
       "description": "Render After Effects animations natively on Web, Android and iOS, and React Native. http://airbnb.io/lottie/",
       "summary": "A library for rendering Adobe After Effects animations natively on the web using JSON.",
       "language": "JavaScript",
-      "stars": 32986,
+      "stars": 33248,
       "tags": [
         "animation",
         "after-effects",
@@ -890,7 +890,7 @@
       "description": " Community CLI for Google Workspace APIs.",
       "summary": "A comprehensive command-line tool for managing Google Workspace services with integrated AI skills.",
       "language": "Rust",
-      "stars": 32777,
+      "stars": 32851,
       "tags": [
         "google-workspace",
         "rust",
@@ -906,7 +906,7 @@
       "description": "A Swiss Army knife for developers.",
       "summary": "A comprehensive Swiss Army knife of offline tools for daily developer tasks.",
       "language": "C#",
-      "stars": 32409,
+      "stars": 32418,
       "tags": [
         "utility",
         "csharp",
@@ -922,7 +922,7 @@
       "description": "Find secrets with Gitleaks 🔑",
       "summary": "A SAST tool for detecting and preventing hardcoded secrets like passwords and API keys.",
       "language": "Go",
-      "stars": 31802,
+      "stars": 31983,
       "tags": [
         "security",
         "secrets-detection",
@@ -938,7 +938,7 @@
       "description": "A self-hostable bookmark-everything app (links, notes and images) with AI-based automatic tagging and full text search",
       "summary": "AI-powered bookmarking app for saving links, notes, and images with automatic tagging.",
       "language": "TypeScript",
-      "stars": 31258,
+      "stars": 31341,
       "tags": [
         "bookmarks",
         "ai-tagging",
@@ -949,12 +949,28 @@
       "starred_at": "2025-01-21T17:23:56Z"
     },
     {
+      "full_name": "GoogleChrome/modern-web-guidance",
+      "url": "https://github.com/GoogleChrome/modern-web-guidance",
+      "description": "Keep your coding agent up to date with the latest web best practices",
+      "summary": "A guide to help AI coding agents follow modern web development best practices.",
+      "language": "",
+      "stars": 31330,
+      "tags": [
+        "web-standards",
+        "ai-agents",
+        "best-practices",
+        "documentation"
+      ],
+      "category": "AI & LLM Tools",
+      "starred_at": "2026-11-14T10:04:04Z"
+    },
+    {
       "full_name": "transloadit/uppy",
       "url": "https://github.com/transloadit/uppy",
       "description": "The next open source file uploader for web browsers :dog: ",
       "summary": "A modular, resumable file uploader for web browsers that integrates with various services.",
       "language": "TypeScript",
-      "stars": 31113,
+      "stars": 31120,
       "tags": [
         "uploader",
         "file-upload",
@@ -970,7 +986,7 @@
       "description": ":partly_sunny: The right way to check the weather",
       "summary": "A console-oriented weather forecast service that works via curl and displays ASCII art.",
       "language": "Go",
-      "stars": 30894,
+      "stars": 30908,
       "tags": [
         "weather",
         "curl",
@@ -981,28 +997,12 @@
       "starred_at": "2021-11-10T17:51:53Z"
     },
     {
-      "full_name": "GoogleChrome/modern-web-guidance",
-      "url": "https://github.com/GoogleChrome/modern-web-guidance",
-      "description": "Keep your coding agent up to date with the latest web best practices",
-      "summary": "A guide to help AI coding agents follow modern web development best practices.",
-      "language": "",
-      "stars": 30659,
-      "tags": [
-        "web-standards",
-        "ai-agents",
-        "best-practices",
-        "documentation"
-      ],
-      "category": "AI & LLM Tools",
-      "starred_at": "2026-11-14T10:04:04Z"
-    },
-    {
       "full_name": "google-labs-code/design.md",
       "url": "https://github.com/google-labs-code/design.md",
       "description": "A format specification for describing a visual identity to coding agents. DESIGN.md gives agents a persistent, structured understanding of a design system.",
       "summary": "A format specification for communicating visual identity and design systems to coding agents.",
       "language": "TypeScript",
-      "stars": 29995,
+      "stars": 30145,
       "tags": [
         "design-system",
         "ai-agents",
@@ -1018,7 +1018,7 @@
       "description": "A command-line benchmarking tool",
       "summary": "A command-line tool for benchmarking programs with statistical analysis and export options.",
       "language": "Rust",
-      "stars": 29492,
+      "stars": 29538,
       "tags": [
         "benchmarking",
         "cli",
@@ -1034,7 +1034,7 @@
       "description": "🎨 A curated list of delightful VS Code packages and resources.",
       "summary": "A curated collection of high-quality extensions, themes, and resources for Visual Studio Code.",
       "language": "JavaScript",
-      "stars": 29312,
+      "stars": 29317,
       "tags": [
         "vscode",
         "extensions",
@@ -1049,7 +1049,7 @@
       "description": "🗃 Open source self-hosted web archiving. Takes URLs/browser history/bookmarks/Pocket/Pinboard/etc., saves HTML, JS, PDFs, media, and more...",
       "summary": "A powerful self-hosted web archiving solution that saves local copies of websites and media.",
       "language": "Python",
-      "stars": 29219,
+      "stars": 29242,
       "tags": [
         "archiving",
         "backup",
@@ -1065,7 +1065,7 @@
       "description": "Blazing fast Neovim framework providing solid defaults and a beautiful UI, enhancing your neovim experience.",
       "summary": "A fast Neovim framework providing solid defaults and a beautiful UI for developers.",
       "language": "Lua",
-      "stars": 28584,
+      "stars": 28594,
       "tags": [
         "neovim",
         "lua",
@@ -1081,7 +1081,7 @@
       "description": "LLM Council works together to answer your hardest questions",
       "summary": "A framework where multiple LLMs collaborate to answer complex questions.",
       "language": "Python",
-      "stars": 27634,
+      "stars": 27824,
       "tags": [
         "multi-agent",
         "llm",
@@ -1097,7 +1097,7 @@
       "description": "An iOS library to natively render After Effects vector animations",
       "summary": "A library that renders After Effects animations natively on iOS using JSON exports.",
       "language": "Swift",
-      "stars": 26972,
+      "stars": 26984,
       "tags": [
         "animation",
         "ios",
@@ -1113,7 +1113,7 @@
       "description": "A powerful JavaScript library for interacting with the Discord API",
       "summary": "A powerful JavaScript library for interacting with the Discord API.",
       "language": "TypeScript",
-      "stars": 26854,
+      "stars": 26860,
       "tags": [
         "discord-api",
         "bot-development",
@@ -1128,7 +1128,7 @@
       "description": "D2 is a modern diagram scripting language that turns text to diagrams.",
       "summary": "A modern declarative scripting language that converts plain text into professional software architecture diagrams.",
       "language": "Go",
-      "stars": 26174,
+      "stars": 26275,
       "tags": [
         "diagramming",
         "text-to-diagram",
@@ -1139,27 +1139,12 @@
       "starred_at": "2022-11-22T15:27:08Z"
     },
     {
-      "full_name": "tayllan/awesome-algorithms",
-      "url": "https://github.com/tayllan/awesome-algorithms",
-      "description": "A curated list of awesome places to learn and/or practice algorithms.",
-      "summary": "A comprehensive list of resources for learning and practicing computer science algorithms.",
-      "language": "",
-      "stars": 25693,
-      "tags": [
-        "algorithms",
-        "education",
-        "computer-science"
-      ],
-      "category": "Learning & Reference",
-      "starred_at": "2021-02-18T01:50:02Z"
-    },
-    {
       "full_name": "fastfetch-cli/fastfetch",
       "url": "https://github.com/fastfetch-cli/fastfetch",
       "description": "A maintained, feature-rich and performance oriented, neofetch like system information tool.",
       "summary": "A high-performance, feature-rich system information tool similar to neofetch.",
       "language": "C",
-      "stars": 25641,
+      "stars": 25702,
       "tags": [
         "system-info",
         "fetch",
@@ -1170,12 +1155,27 @@
       "starred_at": "2026-07-02T16:07:30Z"
     },
     {
+      "full_name": "tayllan/awesome-algorithms",
+      "url": "https://github.com/tayllan/awesome-algorithms",
+      "description": "A curated list of awesome places to learn and/or practice algorithms.",
+      "summary": "A comprehensive list of resources for learning and practicing computer science algorithms.",
+      "language": "",
+      "stars": 25700,
+      "tags": [
+        "algorithms",
+        "education",
+        "computer-science"
+      ],
+      "category": "Learning & Reference",
+      "starred_at": "2021-02-18T01:50:02Z"
+    },
+    {
       "full_name": "chromium/chromium",
       "url": "https://github.com/chromium/chromium",
       "description": "The official GitHub mirror of the Chromium source",
       "summary": "The open-source project behind the Google Chrome browser and its rendering engine.",
       "language": "",
-      "stars": 25570,
+      "stars": 25622,
       "tags": [
         "browser",
         "open-source",
@@ -1191,7 +1191,7 @@
       "description": "The modern link attribution platform. Loved by world-class engineering teams at Twilio, Zillow, Jobber, Vercel, Raycast, and more.",
       "summary": "An open-source link management and attribution platform designed for modern engineering teams.",
       "language": "TypeScript",
-      "stars": 25307,
+      "stars": 25338,
       "tags": [
         "link-management",
         "analytics",
@@ -1208,7 +1208,7 @@
       "description": "A fancy, easy-to-use and reactive self-hosted docker compose.yaml stack-oriented manager",
       "summary": "A reactive self-hosted manager for Docker Compose stacks and YAML files.",
       "language": "TypeScript",
-      "stars": 25019,
+      "stars": 25041,
       "tags": [
         "docker",
         "docker-compose",
@@ -1224,7 +1224,7 @@
       "description": "A command-line installer for Windows.",
       "summary": "A command-line installer and package manager for Windows users.",
       "language": "PowerShell",
-      "stars": 24894,
+      "stars": 24917,
       "tags": [
         "windows",
         "package-manager",
@@ -1237,10 +1237,10 @@
     {
       "full_name": "processing/p5.js",
       "url": "https://github.com/processing/p5.js",
-      "description": "p5.js is a client-side JS platform that empowers artists, designers, students, and anyone to learn to code and express themselves creatively on the web. It is based on the core principles of Processing. Looking for p5.js 2.0? http://beta.p5js.org",
+      "description": "p5.js is a client-side JS platform that empowers artists, designers, students, and anyone to learn to code and express themselves creatively on the web. It is based on the core principles of Processing. Looking for p5.js 1.x? https://v1.p5js.org",
       "summary": "A client-side JavaScript library for creative coding, art, and visual design on the web.",
       "language": "JavaScript",
-      "stars": 24538,
+      "stars": 24570,
       "tags": [
         "creative-coding",
         "graphics",
@@ -1256,7 +1256,7 @@
       "description": "Bootstrap 5 & Material Design UI KIT",
       "summary": "A UI kit combining Bootstrap 5 with Material Design for web development.",
       "language": "SCSS",
-      "stars": 24218,
+      "stars": 24220,
       "tags": [
         "bootstrap",
         "ui-kit",
@@ -1271,7 +1271,7 @@
       "description": "Private, fast, and honest web browser",
       "summary": "A private and fast web browser built on top of the Chromium engine.",
       "language": "C++",
-      "stars": 23805,
+      "stars": 24101,
       "tags": [
         "browser",
         "privacy",
@@ -1287,7 +1287,7 @@
       "description": "Show usage stats for OpenAI Codex and Claude Code, without having to login.",
       "summary": "A menu bar utility to monitor usage statistics for OpenAI Codex and Claude Code.",
       "language": "Swift",
-      "stars": 23745,
+      "stars": 23858,
       "tags": [
         "openai-codex",
         "claude-code",
@@ -1303,7 +1303,7 @@
       "description": "🖼️  A command-line system information tool written in bash 3.2+",
       "summary": "A command-line tool that displays system information alongside an ASCII logo.",
       "language": "Shell",
-      "stars": 23597,
+      "stars": 23598,
       "tags": [
         "bash",
         "system-info",
@@ -1318,7 +1318,7 @@
       "description": "The better way to deal with JSON data in Swift.",
       "summary": "A popular Swift library that simplifies the process of handling and parsing JSON data.",
       "language": "Swift",
-      "stars": 22915,
+      "stars": 22914,
       "tags": [
         "json",
         "swift",
@@ -1334,7 +1334,7 @@
       "description": "Docmost is an open-source collaborative wiki and documentation software. It is an open-source alternative to Confluence and Notion.",
       "summary": "Open-source collaborative wiki and documentation software for teams.",
       "language": "TypeScript",
-      "stars": 22658,
+      "stars": 22702,
       "tags": [
         "wiki",
         "documentation",
@@ -1350,7 +1350,7 @@
       "description": "Simple and fast JSON database",
       "summary": "A simple, lightweight JSON-powered database for small projects and local storage.",
       "language": "TypeScript",
-      "stars": 22576,
+      "stars": 22579,
       "tags": [
         "json-database",
         "embedded",
@@ -1365,7 +1365,7 @@
       "description": "Elegant transition library for iOS & tvOS",
       "summary": "A library for building elegant view controller transitions in iOS and tvOS applications.",
       "language": "Swift",
-      "stars": 22501,
+      "stars": 22504,
       "tags": [
         "ios",
         "swift",
@@ -1380,7 +1380,7 @@
       "description": "A beautiful replacement for JavaScript's \"alert\"",
       "summary": "A beautiful and customizable replacement for standard JavaScript alert and popup dialogs.",
       "language": "TypeScript",
-      "stars": 22223,
+      "stars": 22222,
       "tags": [
         "ui-components",
         "modal",
@@ -1411,7 +1411,7 @@
       "description": "A High-Quality Real Time Upscaler for Anime Video",
       "summary": "A high-quality real-time upscaler for anime video using neural networks.",
       "language": "Jupyter Notebook",
-      "stars": 21761,
+      "stars": 21821,
       "tags": [
         "upscaling",
         "video-processing",
@@ -1421,44 +1421,12 @@
       "starred_at": "2021-01-14T19:29:30Z"
     },
     {
-      "full_name": "SBoudrias/Inquirer.js",
-      "url": "https://github.com/SBoudrias/Inquirer.js",
-      "description": "A collection of common interactive command line user interfaces.",
-      "summary": "A collection of common interactive command-line user interfaces for Node.js applications.",
-      "language": "TypeScript",
-      "stars": 21651,
-      "tags": [
-        "cli",
-        "interactive",
-        "nodejs",
-        "prompt"
-      ],
-      "category": "Libraries & SDKs",
-      "starred_at": "2025-10-24T16:36:22Z"
-    },
-    {
-      "full_name": "charmbracelet/vhs",
-      "url": "https://github.com/charmbracelet/vhs",
-      "description": "Your CLI home video recorder 📼",
-      "summary": "A CLI tool that allows you to record terminal sessions as high-quality GIFs.",
-      "language": "Go",
-      "stars": 21604,
-      "tags": [
-        "terminal",
-        "recorder",
-        "gif",
-        "automation"
-      ],
-      "category": "CLI & Terminal",
-      "starred_at": "2025-09-15T22:09:25Z"
-    },
-    {
       "full_name": "w-okada/voice-changer",
       "url": "https://github.com/w-okada/voice-changer",
       "description": "リアルタイムボイスチェンジャー Realtime Voice Changer",
       "summary": "A real-time AI voice changer supporting various models and low-latency conversion.",
-      "language": "Python",
-      "stars": 21604,
+      "language": "Rust",
+      "stars": 21669,
       "tags": [
         "voice-conversion",
         "real-time",
@@ -1469,12 +1437,44 @@
       "starred_at": "2023-04-10T13:45:47Z"
     },
     {
+      "full_name": "charmbracelet/vhs",
+      "url": "https://github.com/charmbracelet/vhs",
+      "description": "Your CLI home video recorder 📼",
+      "summary": "A CLI tool that allows you to record terminal sessions as high-quality GIFs.",
+      "language": "Go",
+      "stars": 21649,
+      "tags": [
+        "terminal",
+        "recorder",
+        "gif",
+        "automation"
+      ],
+      "category": "CLI & Terminal",
+      "starred_at": "2025-09-15T22:09:25Z"
+    },
+    {
+      "full_name": "SBoudrias/Inquirer.js",
+      "url": "https://github.com/SBoudrias/Inquirer.js",
+      "description": "A collection of common interactive command line user interfaces.",
+      "summary": "A collection of common interactive command-line user interfaces for Node.js applications.",
+      "language": "TypeScript",
+      "stars": 21649,
+      "tags": [
+        "cli",
+        "interactive",
+        "nodejs",
+        "prompt"
+      ],
+      "category": "Libraries & SDKs",
+      "starred_at": "2025-10-24T16:36:22Z"
+    },
+    {
       "full_name": "ExistentialAudio/BlackHole",
       "url": "https://github.com/ExistentialAudio/BlackHole",
       "description": "BlackHole is a modern macOS audio loopback driver that allows applications to pass audio to other applications with zero additional latency.",
       "summary": "A virtual macOS audio driver for routing audio between different applications with zero latency.",
       "language": "C",
-      "stars": 20199,
+      "stars": 20221,
       "tags": [
         "macos",
         "audio-driver",
@@ -1484,27 +1484,12 @@
       "starred_at": "2023-03-02T11:05:12Z"
     },
     {
-      "full_name": "githubnext/monaspace",
-      "url": "https://github.com/githubnext/monaspace",
-      "description": "An innovative superfamily of fonts for code",
-      "summary": "An innovative superfamily of variable fonts specifically designed for code and developers.",
-      "language": "Shell",
-      "stars": 19974,
-      "tags": [
-        "typography",
-        "fonts",
-        "coding-font"
-      ],
-      "category": "Developer Tools",
-      "starred_at": "2024-02-03T16:33:29Z"
-    },
-    {
       "full_name": "ccusage/ccusage",
       "url": "https://github.com/ccusage/ccusage",
       "description": "npx ccusage",
       "summary": "A Rust-based command-line utility for checking resource or credit usage.",
       "language": "Rust",
-      "stars": 19889,
+      "stars": 20002,
       "tags": [
         "rust",
         "usage-stats",
@@ -1514,12 +1499,27 @@
       "starred_at": "2025-06-10T15:32:13Z"
     },
     {
+      "full_name": "githubnext/monaspace",
+      "url": "https://github.com/githubnext/monaspace",
+      "description": "An innovative superfamily of fonts for code",
+      "summary": "An innovative superfamily of variable fonts specifically designed for code and developers.",
+      "language": "Shell",
+      "stars": 19985,
+      "tags": [
+        "typography",
+        "fonts",
+        "coding-font"
+      ],
+      "category": "Developer Tools",
+      "starred_at": "2024-02-03T16:33:29Z"
+    },
+    {
       "full_name": "ppy/osu",
       "url": "https://github.com/ppy/osu",
       "description": "rhythm is just a *click* away!",
       "summary": "The open-source code for the popular rhythm game osu!.",
       "language": "C#",
-      "stars": 19687,
+      "stars": 19720,
       "tags": [
         "rhythm-game",
         "c-sharp",
@@ -1534,7 +1534,7 @@
       "description": "An open-source screen recorder built with web technology",
       "summary": "An open-source screen recorder for macOS built using web technologies.",
       "language": "TypeScript",
-      "stars": 19446,
+      "stars": 19455,
       "tags": [
         "screen-recorder",
         "macos",
@@ -1550,7 +1550,7 @@
       "description": "ESM-powered frontend build tool. Instant, lightweight, unbundled development. ✌️",
       "summary": "A lightweight frontend build tool that leverages native ESM for instant development unbundling.",
       "language": "JavaScript",
-      "stars": 19250,
+      "stars": 19248,
       "tags": [
         "build-tool",
         "esm",
@@ -1566,7 +1566,7 @@
       "description": "📊 An infographics generator with 30+ plugins and 300+ options to display stats about your GitHub account and render them as SVG, Markdown, PDF or JSON!",
       "summary": "An extensive infographics generator to display detailed GitHub account statistics.",
       "language": "JavaScript",
-      "stars": 17534,
+      "stars": 17558,
       "tags": [
         "github",
         "infographics",
@@ -1581,7 +1581,7 @@
       "description": "⬆️ GitHub Actions uptime monitor & status page by @AnandChowdhary",
       "summary": "A GitHub Actions powered uptime monitor and status page generator for tracking service availability.",
       "language": "Markdown",
-      "stars": 17231,
+      "stars": 17238,
       "tags": [
         "uptime",
         "status-page",
@@ -1597,7 +1597,7 @@
       "description": "🚀 PR Agent: The Original Open-Source PR Reviewer. This project is not the Qodo free tier.",
       "summary": "An AI-powered agent that automates pull request reviews and analysis.",
       "language": "Python",
-      "stars": 17059,
+      "stars": 17171,
       "tags": [
         "code-review",
         "git-automation",
@@ -1613,7 +1613,7 @@
       "description": "Codeless drop-in universal library allows to prevent issues of keyboard sliding up and cover UITextField/UITextView. Neither need to write any code nor any setup required and much more.",
       "summary": "A codeless drop-in library for iOS that prevents the keyboard from covering text fields.",
       "language": "Swift",
-      "stars": 16620,
+      "stars": 16621,
       "tags": [
         "ios",
         "swift",
@@ -1629,7 +1629,7 @@
       "description": "A simple server for sending and receiving messages in real-time per WebSocket. (Includes a sleek web-ui)",
       "summary": "A self-hosted server for sending and receiving real-time push notifications.",
       "language": "Go",
-      "stars": 16424,
+      "stars": 16590,
       "tags": [
         "notifications",
         "websocket",
@@ -1659,7 +1659,7 @@
       "description": "MBProgressHUD + Customizations",
       "summary": "An iOS activity indicator library for displaying translucent HUDs with indicators and labels.",
       "language": "Objective-C",
-      "stars": 15889,
+      "stars": 15887,
       "tags": [
         "ios",
         "objective-c",
@@ -1691,7 +1691,7 @@
       "description": "🚦 Cachet, the open source, self-hosted status page system.",
       "summary": "An open-source, self-hosted status page system for tracking service outages.",
       "language": "PHP",
-      "stars": 15271,
+      "stars": 15274,
       "tags": [
         "status-page",
         "php",
@@ -1707,7 +1707,7 @@
       "description": "Tool for shell commands execution, visualization and alerting. Configured with a simple YAML file.",
       "summary": "A tool for shell command execution, visualization, and alerting via YAML configuration.",
       "language": "Go",
-      "stars": 14824,
+      "stars": 14827,
       "tags": [
         "visualization",
         "monitoring",
@@ -1722,7 +1722,7 @@
       "description": "Pretrained models for TensorFlow.js",
       "summary": "A collection of pre-trained machine learning models optimized for use in the browser.",
       "language": "TypeScript",
-      "stars": 14818,
+      "stars": 14821,
       "tags": [
         "tensorflow-js",
         "machine-learning",
@@ -1738,7 +1738,7 @@
       "description": "Cross-browser QRCode generator for javascript",
       "summary": "A cross-browser JavaScript library for generating QR codes dynamically.",
       "language": "JavaScript",
-      "stars": 14309,
+      "stars": 14311,
       "tags": [
         "qrcode",
         "javascript",
@@ -1754,7 +1754,7 @@
       "description": " A fast, clean, responsive Hugo theme.",
       "summary": "A fast, clean, and responsive minimalist theme for the Hugo static site generator.",
       "language": "HTML",
-      "stars": 14093,
+      "stars": 14094,
       "tags": [
         "hugo",
         "hugo-theme",
@@ -1770,7 +1770,7 @@
       "description": "A fluid, morphing shell for your Linux desktop",
       "summary": "A fluid and morphing shell interface designed for Linux desktop environments.",
       "language": "QML",
-      "stars": 13759,
+      "stars": 13837,
       "tags": [
         "linux-shell",
         "wayland",
@@ -1786,7 +1786,7 @@
       "description": "ES2015 [ES6] cheatsheet containing tips, tricks, best practices and code snippets",
       "summary": "A comprehensive guide and reference for ES2015 JavaScript features and best practices.",
       "language": "JavaScript",
-      "stars": 13281,
+      "stars": 13279,
       "tags": [
         "javascript",
         "es6",
@@ -1817,7 +1817,7 @@
       "description": "Extremely Fast Compression algorithm",
       "summary": "An extremely fast lossless compression algorithm focused on speed over ratio.",
       "language": "C",
-      "stars": 12965,
+      "stars": 12980,
       "tags": [
         "compression",
         "algorithm",
@@ -1833,7 +1833,7 @@
       "description": "🎉 performant confetti animation in the browser",
       "summary": "A high-performance confetti animation library for web browsers using the Canvas API.",
       "language": "JavaScript",
-      "stars": 12881,
+      "stars": 12882,
       "tags": [
         "animation",
         "canvas",
@@ -1844,27 +1844,12 @@
       "starred_at": "2022-06-28T08:15:30Z"
     },
     {
-      "full_name": "downshift-js/downshift",
-      "url": "https://github.com/downshift-js/downshift",
-      "description": "🏎 A set of primitives to build simple, flexible, WAI-ARIA compliant React autocomplete, combobox or select dropdown components.",
-      "summary": "Accessible React primitives for building autocomplete and dropdown components.",
-      "language": "JavaScript",
-      "stars": 12303,
-      "tags": [
-        "react",
-        "accessibility",
-        "ui-primitives"
-      ],
-      "category": "Web & Frontend",
-      "starred_at": "2022-12-05T12:47:19Z"
-    },
-    {
       "full_name": "openai/shap-e",
       "url": "https://github.com/openai/shap-e",
       "description": "Generate 3D objects conditioned on text or images",
       "summary": "A conditional generative model for creating 3D objects from text or image prompts.",
       "language": "Python",
-      "stars": 12285,
+      "stars": 12301,
       "tags": [
         "3d-generation",
         "generative-ai",
@@ -1875,12 +1860,27 @@
       "starred_at": "2023-05-08T23:16:26Z"
     },
     {
+      "full_name": "downshift-js/downshift",
+      "url": "https://github.com/downshift-js/downshift",
+      "description": "🏎 A set of primitives to build simple, flexible, WAI-ARIA compliant React autocomplete, combobox or select dropdown components.",
+      "summary": "Accessible React primitives for building autocomplete and dropdown components.",
+      "language": "JavaScript",
+      "stars": 12299,
+      "tags": [
+        "react",
+        "accessibility",
+        "ui-primitives"
+      ],
+      "category": "Web & Frontend",
+      "starred_at": "2022-12-05T12:47:19Z"
+    },
+    {
       "full_name": "is-a-dev/register",
       "url": "https://github.com/is-a-dev/register",
       "description": "Grab your own sweet-looking '.is-a.dev' subdomain.",
       "summary": "A service for developers to register free .is-a.dev subdomains via GitHub.",
       "language": "JavaScript",
-      "stars": 12141,
+      "stars": 12198,
       "tags": [
         "dns",
         "subdomain",
@@ -1896,7 +1896,7 @@
       "description": "Command-line Git information tool",
       "summary": "A command-line tool that displays summary information and statistics for Git repositories.",
       "language": "Rust",
-      "stars": 12109,
+      "stars": 12117,
       "tags": [
         "git",
         "rust",
@@ -1927,7 +1927,7 @@
       "description": "Take control over your live stream video by running it yourself.  Streaming + chat out of the box.",
       "summary": "A self-hosted live video streaming and chat server for independent content creators.",
       "language": "Go",
-      "stars": 11756,
+      "stars": 11774,
       "tags": [
         "streaming",
         "video",
@@ -1943,7 +1943,7 @@
       "description": "Self-hosted bookmark manager that is designed be to be minimal, fast, and easy to set up using Docker.",
       "summary": "A fast and minimal self-hosted bookmark manager designed for easy Docker deployment.",
       "language": "Python",
-      "stars": 11524,
+      "stars": 11546,
       "tags": [
         "bookmarks",
         "docker",
@@ -1958,7 +1958,7 @@
       "description": "Provides an efficient allocation free async/await integration for Unity.",
       "summary": "Provides efficient, allocation-free async/await integration for Unity development.",
       "language": "C#",
-      "stars": 11344,
+      "stars": 11343,
       "tags": [
         "unity",
         "async-await",
@@ -1974,7 +1974,7 @@
       "description": "Official JavaScript / TypeScript library for the OpenAI API",
       "summary": "The official Node.js library for integrating OpenAI's API into JavaScript and TypeScript applications.",
       "language": "TypeScript",
-      "stars": 11316,
+      "stars": 11327,
       "tags": [
         "openai",
         "typescript",
@@ -1984,27 +1984,12 @@
       "starred_at": "2023-03-03T11:26:58Z"
     },
     {
-      "full_name": "Templarian/MaterialDesign",
-      "url": "https://github.com/Templarian/MaterialDesign",
-      "description": "✒7000+ Material Design Icons from the Community",
-      "summary": "A massive collection of community-driven Material Design icons for web and mobile.",
-      "language": "",
-      "stars": 11315,
-      "tags": [
-        "icons",
-        "material-design",
-        "svg"
-      ],
-      "category": "Web & Frontend",
-      "starred_at": "2021-01-16T16:58:20Z"
-    },
-    {
       "full_name": "blinkospace/blinko",
       "url": "https://github.com/blinkospace/blinko",
       "description": "An open-source, self-hosted personal AI note tool prioritizing privacy, built using TypeScript .",
       "summary": "An open-source, self-hosted personal AI note-taking tool prioritizing user privacy.",
       "language": "TypeScript",
-      "stars": 11300,
+      "stars": 11317,
       "tags": [
         "notes",
         "ai",
@@ -2015,12 +2000,27 @@
       "starred_at": "2025-10-20T12:07:03Z"
     },
     {
+      "full_name": "Templarian/MaterialDesign",
+      "url": "https://github.com/Templarian/MaterialDesign",
+      "description": "✒7000+ Material Design Icons from the Community",
+      "summary": "A massive collection of community-driven Material Design icons for web and mobile.",
+      "language": "",
+      "stars": 11316,
+      "tags": [
+        "icons",
+        "material-design",
+        "svg"
+      ],
+      "category": "Web & Frontend",
+      "starred_at": "2021-01-16T16:58:20Z"
+    },
+    {
       "full_name": "thedevs-network/kutt",
       "url": "https://github.com/thedevs-network/kutt",
       "description": "Free Modern URL Shortener.",
       "summary": "A modern, open-source URL shortener with support for custom domains and detailed analytics.",
       "language": "JavaScript",
-      "stars": 11245,
+      "stars": 11251,
       "tags": [
         "url-shortener",
         "link-management",
@@ -2035,7 +2035,7 @@
       "description": "⭕ Share quick reference cheat sheet for developers.",
       "summary": "A collection of quick reference cheat sheets for developers across various languages.",
       "language": "EJS",
-      "stars": 11040,
+      "stars": 11045,
       "tags": [
         "cheatsheet",
         "developer-guide",
@@ -2051,7 +2051,7 @@
       "description": "🐶 Automated code review tool integrated with any code analysis tools regardless of programming language",
       "summary": "An automated code review tool that integrates analysis tool outputs into pull requests.",
       "language": "Go",
-      "stars": 9802,
+      "stars": 9818,
       "tags": [
         "code-review",
         "linter",
@@ -2067,7 +2067,7 @@
       "description": "💪🏻 Blazing-fast system monitoring for your desktop (built with Rust, Tauri & Svelte)",
       "summary": "A fast, cross-platform system monitor built with Rust, Tauri, and Svelte.",
       "language": "Svelte",
-      "stars": 9635,
+      "stars": 9648,
       "tags": [
         "htop",
         "rust",
@@ -2098,7 +2098,7 @@
       "description": "Highly configurable logging library",
       "summary": "A highly configurable and beautiful logging library for Node.js applications.",
       "language": "JavaScript",
-      "stars": 9169,
+      "stars": 9166,
       "tags": [
         "logging",
         "nodejs",
@@ -2114,7 +2114,7 @@
       "description": "JavaScript Performance Monitor",
       "summary": "A lightweight JavaScript performance monitor for tracking frame rates and memory usage.",
       "language": "JavaScript",
-      "stars": 9162,
+      "stars": 9163,
       "tags": [
         "performance",
         "fps",
@@ -2130,7 +2130,7 @@
       "description": "NSFW detection on the client-side via TensorFlow.js",
       "summary": "A client-side library for detecting indecent content in images using machine learning.",
       "language": "TypeScript",
-      "stars": 9042,
+      "stars": 9049,
       "tags": [
         "tensorflow-js",
         "content-moderation",
@@ -2146,7 +2146,7 @@
       "description": "Wallos: Open-source, self-hostable personal subscription tracker. Visualize your recurring expenses, manage your budget, and save money.",
       "summary": "Self-hostable personal subscription tracker to manage recurring expenses and budgets.",
       "language": "PHP",
-      "stars": 8989,
+      "stars": 9033,
       "tags": [
         "finance",
         "subscriptions",
@@ -2162,7 +2162,7 @@
       "description": "A very simple toon lit shader example, for you to learn writing custom lit shader in Unity URP",
       "summary": "An educational example for writing custom toon lit shaders in Unity's Universal Render Pipeline.",
       "language": "ShaderLab",
-      "stars": 7898,
+      "stars": 7912,
       "tags": [
         "unity",
         "urp",
@@ -2173,12 +2173,27 @@
       "starred_at": "2021-01-14T19:26:26Z"
     },
     {
+      "full_name": "googleapis/release-please",
+      "url": "https://github.com/googleapis/release-please",
+      "description": "generate release PRs based on the conventionalcommits.org spec",
+      "summary": "Automates GitHub releases and changelogs based on conventional commit messages.",
+      "language": "TypeScript",
+      "stars": 7900,
+      "tags": [
+        "automation",
+        "release-management",
+        "git-workflow"
+      ],
+      "category": "Developer Tools",
+      "starred_at": "2024-03-19T13:04:28Z"
+    },
+    {
       "full_name": "jaywalnut310/vits",
       "url": "https://github.com/jaywalnut310/vits",
       "description": "VITS: Conditional Variational Autoencoder with Adversarial Learning for End-to-End Text-to-Speech",
       "summary": "End-to-end text-to-speech model using variational autoencoders and adversarial learning.",
       "language": "Python",
-      "stars": 7896,
+      "stars": 7895,
       "tags": [
         "tts",
         "pytorch",
@@ -2189,27 +2204,12 @@
       "starred_at": "2022-03-25T13:04:46Z"
     },
     {
-      "full_name": "googleapis/release-please",
-      "url": "https://github.com/googleapis/release-please",
-      "description": "generate release PRs based on the conventionalcommits.org spec",
-      "summary": "Automates GitHub releases and changelogs based on conventional commit messages.",
-      "language": "TypeScript",
-      "stars": 7876,
-      "tags": [
-        "automation",
-        "release-management",
-        "git-workflow"
-      ],
-      "category": "Developer Tools",
-      "starred_at": "2024-03-19T13:04:28Z"
-    },
-    {
       "full_name": "MrLesk/Backlog.md",
       "url": "https://github.com/MrLesk/Backlog.md",
       "description": "Backlog.md - A tool for managing project collaboration between humans and AI Agents in a git ecosystem",
       "summary": "A markdown-based task management tool designed for collaboration between human developers and AI agents.",
       "language": "TypeScript",
-      "stars": 7719,
+      "stars": 7808,
       "tags": [
         "agentic-ai",
         "project-management",
@@ -2225,7 +2225,7 @@
       "description": "🐨 Elegant Console Logger for Node.js and Browser ",
       "summary": "An elegant and feature-rich console logger for Node.js and browser environments.",
       "language": "TypeScript",
-      "stars": 7434,
+      "stars": 7435,
       "tags": [
         "logging",
         "node-js",
@@ -2240,7 +2240,7 @@
       "description": "Reactive Extensions for Unity",
       "summary": "A reimplementation of Reactive Extensions for the Unity game engine.",
       "language": "C#",
-      "stars": 7310,
+      "stars": 7309,
       "tags": [
         "unity",
         "reactive-extensions",
@@ -2256,7 +2256,7 @@
       "description": "An arbitrary-precision Decimal type for JavaScript",
       "summary": "An arbitrary-precision decimal type library for JavaScript applications.",
       "language": "JavaScript",
-      "stars": 7279,
+      "stars": 7281,
       "tags": [
         "javascript",
         "math",
@@ -2272,7 +2272,7 @@
       "description": "CoreNet: A library for training deep neural networks",
       "summary": "Apple's library for training deep neural networks across various computer vision tasks.",
       "language": "Jupyter Notebook",
-      "stars": 7020,
+      "stars": 7025,
       "tags": [
         "deep-learning",
         "neural-networks",
@@ -2288,7 +2288,7 @@
       "description": "The extremely fast MessagePack serializer for C#. / msgpack.org[C#]",
       "summary": "An extremely fast MessagePack binary serializer for C# and Unity environments.",
       "language": "C#",
-      "stars": 6853,
+      "stars": 6857,
       "tags": [
         "serialization",
         "c-sharp",
@@ -2305,7 +2305,7 @@
       "description": "東京都 新型コロナウイルス感染症対策サイト / Tokyo COVID-19 Task Force website",
       "summary": "The official open-source website for the Tokyo Metropolitan Government's COVID-19 task force.",
       "language": "Vue",
-      "stars": 6163,
+      "stars": 6162,
       "tags": [
         "vuejs",
         "dashboard",
@@ -2321,7 +2321,7 @@
       "description": ":mailbox_with_mail: Simple, private file sharing. Mirror of https://gitlab.com/timvisee/send",
       "summary": "A simple, private, and encrypted file-sharing service based on Firefox Send.",
       "language": "JavaScript",
-      "stars": 5978,
+      "stars": 5988,
       "tags": [
         "file-sharing",
         "encryption",
@@ -2337,7 +2337,7 @@
       "description": "Secure Dotenv—from the creator of `dotenv`",
       "summary": "A secure version of dotenv that supports encrypted environment variables.",
       "language": "Rust",
-      "stars": 5912,
+      "stars": 5916,
       "tags": [
         "dotenv",
         "secrets-management",
@@ -2353,7 +2353,7 @@
       "description": "The minimalistic document archiving platform.",
       "summary": "A minimalistic self-hosted platform for document archiving and management.",
       "language": "TypeScript",
-      "stars": 5845,
+      "stars": 5855,
       "tags": [
         "archiving",
         "documents",
@@ -2369,7 +2369,7 @@
       "description": "🎶 A Discord music bot that's easy to set up and run yourself!",
       "summary": "A self-hostable Discord music bot with support for multiple audio sources.",
       "language": "Java",
-      "stars": 5801,
+      "stars": 5798,
       "tags": [
         "discord-bot",
         "music-player",
@@ -2385,7 +2385,7 @@
       "description": "ChartView made in SwiftUI",
       "summary": "A dedicated library for creating beautiful and interactive charts using SwiftUI.",
       "language": "Swift",
-      "stars": 5647,
+      "stars": 5649,
       "tags": [
         "swiftui",
         "charts",
@@ -2401,7 +2401,7 @@
       "description": "Android ADB desktop app",
       "summary": "A desktop application providing a graphical interface for Android Debug Bridge (ADB).",
       "language": "TypeScript",
-      "stars": 5623,
+      "stars": 5628,
       "tags": [
         "android",
         "adb",
@@ -2432,7 +2432,7 @@
       "description": "A natural language date parser in Javascript",
       "summary": "A natural language date parser that extracts date information from unstructured text.",
       "language": "TypeScript",
-      "stars": 5307,
+      "stars": 5308,
       "tags": [
         "javascript",
         "date-parsing",
@@ -2448,7 +2448,7 @@
       "description": "Stunning status pages, batteries included!",
       "summary": "A modern, self-hosted status page system with built-in monitoring and incident management.",
       "language": "TypeScript",
-      "stars": 5296,
+      "stars": 5304,
       "tags": [
         "status-page",
         "monitoring",
@@ -2464,7 +2464,7 @@
       "description": "🎶 Ultimate lyrics app for macOS.",
       "summary": "A comprehensive lyrics application for macOS that integrates with various music players.",
       "language": "Swift",
-      "stars": 5265,
+      "stars": 5268,
       "tags": [
         "macos",
         "lyrics",
@@ -2480,7 +2480,7 @@
       "description": "✨A static blog template built with Astro. ",
       "summary": "A minimalist static blog template built with Astro and Tailwind CSS.",
       "language": "Astro",
-      "stars": 5220,
+      "stars": 5226,
       "tags": [
         "astro",
         "blog",
@@ -2512,7 +2512,7 @@
       "description": "A secure, configurable file-sharing and URL shortening web app written in Rust.",
       "summary": "A secure and highly configurable self-hosted web application for sharing files and shortening URLs.",
       "language": "Rust",
-      "stars": 4676,
+      "stars": 4683,
       "tags": [
         "pastebin",
         "file-sharing",
@@ -2544,7 +2544,7 @@
       "description": "🦜 Super Expressive is a zero-dependency JavaScript library for building regular expressions in (almost) natural language",
       "summary": "A JavaScript library for building complex regular expressions using a near-natural language API.",
       "language": "JavaScript",
-      "stars": 4602,
+      "stars": 4600,
       "tags": [
         "regex",
         "javascript",
@@ -2576,7 +2576,7 @@
       "description": "An app to monitor the (Codex) situation",
       "summary": "A desktop application built with Tauri to monitor the status of AI Codex services.",
       "language": "TypeScript",
-      "stars": 4390,
+      "stars": 4392,
       "tags": [
         "ai-monitoring",
         "tauri",
@@ -2591,7 +2591,7 @@
       "description": "A real-time 3D digital map of Tokyo's public transport system",
       "summary": "A real-time 3D digital map visualizing Tokyo's public transport system.",
       "language": "JavaScript",
-      "stars": 4265,
+      "stars": 4270,
       "tags": [
         "3d-map",
         "visualization",
@@ -2606,7 +2606,7 @@
       "description": "UnityChanToonShaderVer2 Project / v.2.0.9 Release",
       "summary": "The official Unity-Chan toon shader project for achieving high-quality anime-style rendering.",
       "language": "ShaderLab",
-      "stars": 4109,
+      "stars": 4110,
       "tags": [
         "unity",
         "toon-shader",
@@ -2621,7 +2621,7 @@
       "description": "Toasts and popups library written with SwiftUI",
       "summary": "A SwiftUI library for easily displaying toasts, popups, and alerts in iOS apps.",
       "language": "Swift",
-      "stars": 4065,
+      "stars": 4063,
       "tags": [
         "swiftui",
         "ios",
@@ -2637,7 +2637,7 @@
       "description": "ARCHIVED! This plugin is officially a part of OBS as of version 26.1. See note below for info on upgrading. 🎉🎉🎉Creates a virtual webcam device from the output of OBS. Especially useful for streaming smooth, composited video into Zoom, Hangouts, Jitsi etc. Like CatxFish/obs-virtualcam but for macOS.",
       "summary": "A macOS plugin for OBS that creates a virtual webcam output for video conferencing.",
       "language": "Objective-C++",
-      "stars": 4026,
+      "stars": 4027,
       "tags": [
         "obs-studio",
         "macos",
@@ -2653,7 +2653,7 @@
       "description": "SpeedTest by OpenSpeedTest™ is a Free and Open-Source HTML5 Network Performance Estimation Tool Written in Vanilla Javascript and only uses built-in Web APIs like XMLHttpRequest (XHR), HTML, CSS, JS, & SVG. No Third-Party frameworks or libraries are Required. Started in 2011 and moved to OpenSpeedTest.com dedicated Project/Domain Name in 2013.",
       "summary": "A pure JavaScript HTML5 network performance and speed estimation tool.",
       "language": "JavaScript",
-      "stars": 3900,
+      "stars": 3908,
       "tags": [
         "speedtest",
         "network",
@@ -2668,7 +2668,7 @@
       "description": "A tool to generate your GitHub summary card for profile README",
       "summary": "Generates visual summary cards for GitHub profile READMEs using GitHub Actions.",
       "language": "TypeScript",
-      "stars": 3717,
+      "stars": 3719,
       "tags": [
         "github-profile",
         "readme",
@@ -2684,7 +2684,7 @@
       "description": "A cross-platform unofficial Google Assistant Client for Desktop (powered by Google Assistant SDK)",
       "summary": "An unofficial cross-platform desktop client for Google Assistant powered by the SDK.",
       "language": "JavaScript",
-      "stars": 3630,
+      "stars": 3629,
       "tags": [
         "desktop-app",
         "google-assistant",
@@ -2700,7 +2700,7 @@
       "description": "A ShareX/file upload server that is easy to use, packed with features, and with an easy setup!",
       "summary": "A feature-rich, easy-to-setup file upload server designed for ShareX and general use.",
       "language": "TypeScript",
-      "stars": 3554,
+      "stars": 3558,
       "tags": [
         "file-upload",
         "sharex",
@@ -2716,7 +2716,7 @@
       "description": ":desktop_computer: Simple and powerful server for Node.js",
       "summary": "A simple and powerful server-side framework for building Node.js applications.",
       "language": "JavaScript",
-      "stars": 3551,
+      "stars": 3549,
       "tags": [
         "nodejs",
         "backend",
@@ -2748,7 +2748,7 @@
       "description": "UniVRM is a gltf-based VRM format implementation for Unity. English is here https://vrm.dev/en/ . 日本語 はこちら https://vrm.dev/",
       "summary": "A Unity implementation of the VRM file format for 3D humanoid avatars.",
       "language": "C#",
-      "stars": 3447,
+      "stars": 3455,
       "tags": [
         "unity",
         "vrm",
@@ -2763,7 +2763,7 @@
       "description": "A lightweight command-line tool that spins up a local web server to display Git commit diffs in a GitHub-like Files changed view",
       "summary": "A CLI tool that renders Git diffs in a local web-based GitHub-style view.",
       "language": "TypeScript",
-      "stars": 3394,
+      "stars": 3408,
       "tags": [
         "git-diff",
         "cli",
@@ -2779,7 +2779,7 @@
       "description": "無料で使える中品質なテキスト読み上げソフトウェア、VOICEVOXのエディター",
       "summary": "A free, high-quality Japanese text-to-speech software editor for voice synthesis.",
       "language": "TypeScript",
-      "stars": 3333,
+      "stars": 3337,
       "tags": [
         "tts",
         "audio",
@@ -2794,7 +2794,7 @@
       "description": "Core building blocks for AI apps.  High-quality, accessible, and customizable components for AI interfaces.",
       "summary": "High-quality UI building blocks and components specifically designed for AI applications.",
       "language": "TypeScript",
-      "stars": 3212,
+      "stars": 3220,
       "tags": [
         "ui-components",
         "react",
@@ -2809,7 +2809,7 @@
       "description": "In-app purchases and subscriptions made easy. Support for iOS, watchOS, tvOS, macOS, and visionOS.",
       "summary": "A comprehensive SDK for implementing in-app purchases and subscription management on Apple platforms.",
       "language": "Swift",
-      "stars": 3104,
+      "stars": 3108,
       "tags": [
         "ios",
         "subscriptions",
@@ -2825,7 +2825,7 @@
       "description": "uvu is an extremely fast and lightweight test runner for Node.js and the browser",
       "summary": "An extremely fast and lightweight test runner for Node.js and browser environments.",
       "language": "JavaScript",
-      "stars": 3026,
+      "stars": 3022,
       "tags": [
         "testing",
         "test-runner",
@@ -2841,7 +2841,7 @@
       "description": "Personal Website & Blog Theme for Hugo",
       "summary": "A feature-rich and highly customizable personal website and blog theme for Hugo.",
       "language": "HTML",
-      "stars": 2963,
+      "stars": 2969,
       "tags": [
         "hugo",
         "hugo-theme",
@@ -2857,7 +2857,7 @@
       "description": "Single Sign-On for Your Self-Hosted Universe",
       "summary": "A single sign-on solution designed specifically for self-hosted application ecosystems.",
       "language": "TypeScript",
-      "stars": 2956,
+      "stars": 2959,
       "tags": [
         "sso",
         "authentication",
@@ -2889,7 +2889,7 @@
       "description": "Lightweight nudity detection",
       "summary": "A lightweight machine learning framework for nudity detection and content censorship.",
       "language": "Python",
-      "stars": 2522,
+      "stars": 2527,
       "tags": [
         "machine-learning",
         "object-detection",
@@ -2902,10 +2902,10 @@
     {
       "full_name": "0x2E/fusion",
       "url": "https://github.com/0x2E/fusion",
-      "description": "A lightweight, self-hosted friendly RSS reader",
+      "description": "Clean, distraction-free RSS reader you can self-host in seconds",
       "summary": "A lightweight and self-hosted friendly RSS reader for staying updated with feeds.",
-      "language": "TypeScript",
-      "stars": 2474,
+      "language": "Go",
+      "stars": 2477,
       "tags": [
         "rss",
         "reader",
@@ -2921,7 +2921,7 @@
       "description": "A toolkit to make debugging iOS applications easier 🚀",
       "summary": "A comprehensive toolkit for debugging and analyzing iOS applications during development.",
       "language": "Swift",
-      "stars": 2462,
+      "stars": 2465,
       "tags": [
         "ios-debug",
         "swift",
@@ -2937,7 +2937,7 @@
       "description": "All of the Civitai models inside Automatic 1111 Stable Diffusion Web UI",
       "summary": "Integrates Civitai model browsing and downloading directly into the Stable Diffusion Web UI.",
       "language": "Python",
-      "stars": 2359,
+      "stars": 2358,
       "tags": [
         "stable-diffusion",
         "civitai",
@@ -2946,6 +2946,22 @@
       ],
       "category": "AI & LLM Tools",
       "starred_at": "2023-05-07T07:51:28Z"
+    },
+    {
+      "full_name": "context-labs/mactop",
+      "url": "https://github.com/context-labs/mactop",
+      "description": "mactop - Apple Silicon Monitor Top",
+      "summary": "A terminal-based resource monitor specifically designed for Apple Silicon hardware.",
+      "language": "Go",
+      "stars": 2355,
+      "tags": [
+        "macos",
+        "apple-silicon",
+        "terminal",
+        "tui"
+      ],
+      "category": "System Monitoring",
+      "starred_at": "2024-06-02T15:51:31Z"
     },
     {
       "full_name": "snobu/destreamer",
@@ -2962,22 +2978,6 @@
       ],
       "category": "CLI & Terminal",
       "starred_at": "2021-01-14T19:27:10Z"
-    },
-    {
-      "full_name": "context-labs/mactop",
-      "url": "https://github.com/context-labs/mactop",
-      "description": "mactop - Apple Silicon Monitor Top",
-      "summary": "A terminal-based resource monitor specifically designed for Apple Silicon hardware.",
-      "language": "Go",
-      "stars": 2352,
-      "tags": [
-        "macos",
-        "apple-silicon",
-        "terminal",
-        "tui"
-      ],
-      "category": "System Monitoring",
-      "starred_at": "2024-06-02T15:51:31Z"
     },
     {
       "full_name": "owl4ce/dotfiles",
@@ -3001,7 +3001,7 @@
       "description": "Curated list of fonts and everything",
       "summary": "A curated list of high-quality fonts and typography resources.",
       "language": "",
-      "stars": 2122,
+      "stars": 2123,
       "tags": [
         "fonts",
         "awesome-list",
@@ -3017,7 +3017,7 @@
       "description": "🐧ping command but with pingu",
       "summary": "A fun command-line ping utility that features Pingu character animations.",
       "language": "Go",
-      "stars": 2077,
+      "stars": 2078,
       "tags": [
         "ping",
         "network",
@@ -3033,7 +3033,7 @@
       "description": "A game framework written with osu! in mind.",
       "summary": "A powerful 2D game framework written in C# used to power osu!.",
       "language": "C#",
-      "stars": 2054,
+      "stars": 2059,
       "tags": [
         "game-engine",
         "csharp",
@@ -3048,7 +3048,7 @@
       "description": "Simple open source self-hosted file sharing solution.  ",
       "summary": "A simple, open-source, self-hosted alternative to Dropbox or WeTransfer.",
       "language": "JavaScript",
-      "stars": 1992,
+      "stars": 1994,
       "tags": [
         "file-sharing",
         "self-hosted",
@@ -3064,7 +3064,7 @@
       "description": "Custom Diffusion: Multi-Concept Customization of Text-to-Image Diffusion (CVPR 2023)",
       "summary": "Multi-concept customization for text-to-image diffusion models.",
       "language": "Python",
-      "stars": 1979,
+      "stars": 1978,
       "tags": [
         "diffusion",
         "text-to-image",
@@ -3079,7 +3079,7 @@
       "description": "A fast, powerful and beautiful online manager for all static blog frameworks. ",
       "summary": "An online manager and CMS for various static blog frameworks like Hexo and Hugo.",
       "language": "Python",
-      "stars": 1955,
+      "stars": 1954,
       "tags": [
         "cms",
         "static-blog",
@@ -3095,7 +3095,7 @@
       "description": "Popups, popovers, sheets, alerts, toasts, banners, (...) presentation made simple. Written with and for SwiftUI.",
       "summary": "A comprehensive SwiftUI library for presenting popups, sheets, alerts, and banners easily.",
       "language": "Swift",
-      "stars": 1802,
+      "stars": 1803,
       "tags": [
         "swiftui",
         "ios",
@@ -3127,7 +3127,7 @@
       "description": "A simple Astro theme. Use it to create your blog or website.",
       "summary": "A simple and clean Astro theme for creating personal blogs or websites.",
       "language": "Astro",
-      "stars": 1757,
+      "stars": 1762,
       "tags": [
         "astro",
         "blog",
@@ -3159,7 +3159,7 @@
       "description": "A feature rich toon shader for unity and VR Chat",
       "summary": "A feature-rich toon shader designed for Unity and VRChat avatars and environments.",
       "language": "ShaderLab",
-      "stars": 1692,
+      "stars": 1694,
       "tags": [
         "shader",
         "unity",
@@ -3175,7 +3175,7 @@
       "description": "A number of preset loading indicators created with SwiftUI",
       "summary": "A collection of customizable loading and activity indicators built specifically for SwiftUI.",
       "language": "Swift",
-      "stars": 1680,
+      "stars": 1681,
       "tags": [
         "swiftui",
         "ios",
@@ -3207,7 +3207,7 @@
       "description": "🚀🀄️ A fast and strong AI for riichi mahjong, powered by Rust and deep reinforcement learning.",
       "summary": "A high-performance Riichi Mahjong AI powered by deep reinforcement learning and Rust.",
       "language": "Rust",
-      "stars": 1643,
+      "stars": 1652,
       "tags": [
         "mahjong",
         "reinforcement-learning",
@@ -3223,7 +3223,7 @@
       "description": "Samples designed as exercises to be ported from Unity GameObjects/MonoBehaviours to Unity DOTS. ",
       "summary": "Educational samples for porting Unity GameObjects to the Data-Oriented Technology Stack.",
       "language": "C#",
-      "stars": 1640,
+      "stars": 1641,
       "tags": [
         "unity",
         "dots",
@@ -3238,7 +3238,7 @@
       "description": "Unity Toon Shader",
       "summary": "Official Unity toon shader for achieving stylized, non-photorealistic rendering.",
       "language": "C#",
-      "stars": 1638,
+      "stars": 1640,
       "tags": [
         "unity",
         "shader",
@@ -3270,7 +3270,7 @@
       "description": "PARTY OR DIE",
       "summary": "The official repository for the Cult of the Party Parrot website and assets.",
       "language": "HTML",
-      "stars": 1551,
+      "stars": 1552,
       "tags": [
         "party-parrot",
         "assets",
@@ -3301,7 +3301,7 @@
       "description": "Generate hashes from javascript objects in node and the browser.",
       "summary": "Generates consistent hashes from JavaScript objects in Node.js and browsers.",
       "language": "JavaScript",
-      "stars": 1474,
+      "stars": 1473,
       "tags": [
         "hashing",
         "javascript",
@@ -3316,7 +3316,7 @@
       "description": "🚀 Faster, secure and convenient alternative for JSON.parse for arbitrary inputs",
       "summary": "A faster and more secure alternative to JSON.parse for handling arbitrary inputs.",
       "language": "TypeScript",
-      "stars": 1461,
+      "stars": 1462,
       "tags": [
         "json-parser",
         "security",
@@ -3331,7 +3331,7 @@
       "description": "Style-Bert-VITS2: Bert-VITS2 with more controllable voice styles.",
       "summary": "An enhanced Bert-VITS2 implementation for highly controllable and expressive text-to-speech synthesis.",
       "language": "Python",
-      "stars": 1443,
+      "stars": 1446,
       "tags": [
         "text-to-speech",
         "vits2",
@@ -3341,19 +3341,20 @@
       "starred_at": "2024-04-20T13:26:55Z"
     },
     {
-      "full_name": "alelievr/HDRP-Custom-Passes",
-      "url": "https://github.com/alelievr/HDRP-Custom-Passes",
-      "description": "A bunch of custom passes made for HDRP",
-      "summary": "A collection of custom rendering passes designed for Unity's High Definition Render Pipeline.",
-      "language": "C#",
-      "stars": 1434,
+      "full_name": "tomasz-tomczyk/crit",
+      "url": "https://github.com/tomasz-tomczyk/crit",
+      "description": "Review AI coding agents' plans, diffs and running apps in the browser. Local-first, works with any agent.",
+      "summary": "A CLI tool for providing human feedback and oversight to AI coding agents.",
+      "language": "Go",
+      "stars": 1445,
       "tags": [
-        "unity",
-        "hdrp",
-        "shaders"
+        "ai-agents",
+        "code-review",
+        "cli",
+        "agentic-coding"
       ],
-      "category": "Game Dev & Unity",
-      "starred_at": "2021-02-06T15:55:47Z"
+      "category": "AI & LLM Tools",
+      "starred_at": "2026-07-06T16:04:43Z"
     },
     {
       "full_name": "XPoet/hexo-theme-keep",
@@ -3371,20 +3372,19 @@
       "starred_at": "2021-01-19T08:01:41Z"
     },
     {
-      "full_name": "tomasz-tomczyk/crit",
-      "url": "https://github.com/tomasz-tomczyk/crit",
-      "description": "Review AI coding agents' plans, diffs and running apps in the browser. Local-first, works with any agent.",
-      "summary": "A CLI tool for providing human feedback and oversight to AI coding agents.",
-      "language": "Go",
-      "stars": 1413,
+      "full_name": "alelievr/HDRP-Custom-Passes",
+      "url": "https://github.com/alelievr/HDRP-Custom-Passes",
+      "description": "A bunch of custom passes made for HDRP",
+      "summary": "A collection of custom rendering passes designed for Unity's High Definition Render Pipeline.",
+      "language": "C#",
+      "stars": 1432,
       "tags": [
-        "ai-agents",
-        "code-review",
-        "cli",
-        "agentic-coding"
+        "unity",
+        "hdrp",
+        "shaders"
       ],
-      "category": "AI & LLM Tools",
-      "starred_at": "2026-07-06T16:04:43Z"
+      "category": "Game Dev & Unity",
+      "starred_at": "2021-02-06T15:55:47Z"
     },
     {
       "full_name": "standard/semistandard",
@@ -3408,7 +3408,7 @@
       "description": "Free open-source bookmark manager with customisable nested tags. Super fast and lightweight. All data is stored locally.",
       "summary": "A fast, open-source bookmark manager with nested tags and local data storage.",
       "language": "TypeScript",
-      "stars": 1385,
+      "stars": 1390,
       "tags": [
         "bookmarks",
         "manager",
@@ -3424,7 +3424,7 @@
       "description": "Drift is a self-hostable Gist and paste service. Built with Next.js 13 and React Server Components.",
       "summary": "A modern, self-hostable alternative to GitHub Gist built with Next.js.",
       "language": "TypeScript",
-      "stars": 1361,
+      "stars": 1360,
       "tags": [
         "gist",
         "pastebin",
@@ -3471,7 +3471,7 @@
       "description": "reading the undocumented mems accelerometer + gyroscope on apple silicon macbooks via iokit hid",
       "summary": "A utility to read undocumented accelerometer and gyroscope data on Apple Silicon MacBooks.",
       "language": "Python",
-      "stars": 1261,
+      "stars": 1267,
       "tags": [
         "apple-silicon",
         "sensors",
@@ -3487,7 +3487,7 @@
       "description": "⬤▗▚▚▚ Web-based online rhythm action game. Based on HTML5 technologies, React, Redux and Pixi.js.",
       "summary": "A web-based rhythm action game built with modern HTML5 and React technologies.",
       "language": "TypeScript",
-      "stars": 1258,
+      "stars": 1259,
       "tags": [
         "rhythm-game",
         "pixi-js",
@@ -3495,6 +3495,22 @@
       ],
       "category": "Web & Frontend",
       "starred_at": "2024-02-10T13:49:25Z"
+    },
+    {
+      "full_name": "OpenWonderLabs/SwitchBotAPI",
+      "url": "https://github.com/OpenWonderLabs/SwitchBotAPI",
+      "description": "SwitchBot Open API Documents",
+      "summary": "Official documentation for the SwitchBot Open API to control smart home devices.",
+      "language": "",
+      "stars": 1250,
+      "tags": [
+        "api-docs",
+        "iot",
+        "switchbot",
+        "smart-home"
+      ],
+      "category": "Learning & Reference",
+      "starred_at": "2021-10-28T11:22:05Z"
     },
     {
       "full_name": "desmondmorris/node-twitter",
@@ -3513,28 +3529,12 @@
       "starred_at": "2021-01-14T19:28:19Z"
     },
     {
-      "full_name": "OpenWonderLabs/SwitchBotAPI",
-      "url": "https://github.com/OpenWonderLabs/SwitchBotAPI",
-      "description": "SwitchBot Open API Documents",
-      "summary": "Official documentation for the SwitchBot Open API to control smart home devices.",
-      "language": "",
-      "stars": 1247,
-      "tags": [
-        "api-docs",
-        "iot",
-        "switchbot",
-        "smart-home"
-      ],
-      "category": "Learning & Reference",
-      "starred_at": "2021-10-28T11:22:05Z"
-    },
-    {
       "full_name": "Siv3D/OpenSiv3D",
       "url": "https://github.com/Siv3D/OpenSiv3D",
       "description": "C++20 framework for creative coding 🎮🎨🎹 / Cross-platform support (Windows, macOS, Linux, and the Web) ",
       "summary": "A C++20 framework designed for creative coding and cross-platform game development.",
       "language": "C++",
-      "stars": 1203,
+      "stars": 1205,
       "tags": [
         "cpp",
         "game-engine",
@@ -3565,7 +3565,7 @@
       "description": "Tools for various online judges. Downloading sample cases, generating additional test cases, testing your code, and submitting it.",
       "summary": "Tools for competitive programming to download samples, test code, and submit to online judges.",
       "language": "Python",
-      "stars": 1176,
+      "stars": 1177,
       "tags": [
         "competitive-programming",
         "testing",
@@ -3596,7 +3596,7 @@
       "description": "A web application for chatting with AI characters that anyone can easily set up and deploy.",
       "summary": "A web application for easily setting up and chatting with AI-powered characters.",
       "language": "TypeScript",
-      "stars": 1152,
+      "stars": 1153,
       "tags": [
         "ai-character",
         "web-app",
@@ -3611,7 +3611,7 @@
       "description": "Yet another Japanese morphological analyzer",
       "summary": "A high-performance Japanese morphological analyzer for part-of-speech tagging and segmentation.",
       "language": "C++",
-      "stars": 1120,
+      "stars": 1121,
       "tags": [
         "nlp",
         "japanese",
@@ -3627,7 +3627,7 @@
       "description": "",
       "summary": "A high-quality Japanese font with a clean, handwritten aesthetic.",
       "language": "Python",
-      "stars": 1117,
+      "stars": 1120,
       "tags": [
         "typography",
         "fonts",
@@ -3643,7 +3643,7 @@
       "description": "Crowi - The Markdown Wiki - Empower the team with sharing your knowledge",
       "summary": "A self-hostable markdown-based wiki platform designed for team knowledge sharing and documentation.",
       "language": "TypeScript",
-      "stars": 1101,
+      "stars": 1102,
       "tags": [
         "wiki",
         "markdown",
@@ -3659,7 +3659,7 @@
       "description": "LINE Messaging API SDK for Node.js",
       "summary": "Official Node.js SDK for building bots using the LINE Messaging API.",
       "language": "TypeScript",
-      "stars": 1085,
+      "stars": 1086,
       "tags": [
         "line-api",
         "nodejs",
@@ -3675,7 +3675,7 @@
       "description": "Pastebin on Cloudflare worker, with friendly CLI usage and rich features",
       "summary": "A feature-rich pastebin service built on Cloudflare Workers with CLI support.",
       "language": "TypeScript",
-      "stars": 1072,
+      "stars": 1071,
       "tags": [
         "cloudflare-workers",
         "pastebin",
@@ -3707,7 +3707,7 @@
       "description": "Sudoless Apple Silicon system monitor (native SwiftUI GUI) with ANE / Media Engine / memory-bandwidth tracking",
       "summary": "A native SwiftUI system monitor for Apple Silicon tracking bandwidth and neural engines.",
       "language": "Swift",
-      "stars": 1058,
+      "stars": 1059,
       "tags": [
         "apple-silicon",
         "macos",
@@ -3723,7 +3723,7 @@
       "description": "JavaScript implementation of Japanese morphological analyzer",
       "summary": "A pure JavaScript implementation of the Kuromoji Japanese morphological analyzer.",
       "language": "JavaScript",
-      "stars": 1013,
+      "stars": 1012,
       "tags": [
         "javascript",
         "nlp",
@@ -3754,7 +3754,7 @@
       "description": "AIを使ったリアルタイムボイスチェンジャー(Trainer)",
       "summary": "Training tools for an AI-powered real-time voice changer system.",
       "language": "Jupyter Notebook",
-      "stars": 932,
+      "stars": 930,
       "tags": [
         "voice-conversion",
         "ai-voice",
@@ -3770,7 +3770,7 @@
       "description": "One-stop shop for people interested in developing content for VRchat",
       "summary": "A curated list of resources, tools, and tutorials for VRChat content creation.",
       "language": "",
-      "stars": 927,
+      "stars": 929,
       "tags": [
         "vrchat",
         "awesome-list",
@@ -3786,7 +3786,7 @@
       "description": "Starter app to build with the OpenAI Responses API",
       "summary": "A starter application for building projects using the OpenAI Responses API.",
       "language": "TypeScript",
-      "stars": 887,
+      "stars": 888,
       "tags": [
         "openai",
         "starter-kit",
@@ -3818,7 +3818,7 @@
       "description": "Custom icon collection for slack reaction",
       "summary": "A large collection of custom icons designed for use as Slack reactions.",
       "language": "JavaScript",
-      "stars": 828,
+      "stars": 829,
       "tags": [
         "slack",
         "emoji",
@@ -3833,7 +3833,7 @@
       "description": "Rediscover the beauty of typography.",
       "summary": "A clean, typography-focused theme for the Hexo static site generator.",
       "language": "JavaScript",
-      "stars": 808,
+      "stars": 807,
       "tags": [
         "hexo",
         "blog-theme",
@@ -3880,7 +3880,7 @@
       "description": "An experimental compiler for compiling C# to Udon assembly",
       "summary": "An experimental compiler that allows writing C# for VRChat's Udon VM.",
       "language": "C#",
-      "stars": 753,
+      "stars": 752,
       "tags": [
         "csharp",
         "vrchat",
@@ -3911,7 +3911,7 @@
       "description": "",
       "summary": "A Git integration tool specifically designed for the Unity game engine.",
       "language": "JavaScript",
-      "stars": 695,
+      "stars": 696,
       "tags": [
         "git",
         "unity",
@@ -3942,7 +3942,7 @@
       "description": "An environment variables cli tool backed by SQLite",
       "summary": "A CLI tool for managing environment variables backed by a SQLite database.",
       "language": "Rust",
-      "stars": 662,
+      "stars": 661,
       "tags": [
         "cli",
         "env-vars",
@@ -3990,7 +3990,7 @@
       "description": "Hierarchical debug menu system for Unity that makes it easy to create intuitive and organized debug menus.",
       "summary": "A hierarchical debug menu system for Unity to organize in-game development tools.",
       "language": "C#",
-      "stars": 581,
+      "stars": 582,
       "tags": [
         "unity",
         "debug-menu",
@@ -4021,7 +4021,7 @@
       "description": "Craig is a multi-track voice recorder for Discord.",
       "summary": "A multi-track voice recording bot for Discord designed for podcasts and interviews.",
       "language": "TypeScript",
-      "stars": 569,
+      "stars": 570,
       "tags": [
         "discord-bot",
         "audio-recording",
@@ -4037,7 +4037,7 @@
       "description": "エンジニア向け Windows 用電卓アプリ",
       "summary": "A specialized calculator application designed for engineers on the Windows platform.",
       "language": "C#",
-      "stars": 555,
+      "stars": 556,
       "tags": [
         "windows",
         "calculator",
@@ -4046,6 +4046,22 @@
       ],
       "category": "Mobile & Desktop Apps",
       "starred_at": "2023-06-03T15:47:44Z"
+    },
+    {
+      "full_name": "BasisVR/Basis",
+      "url": "https://github.com/BasisVR/Basis",
+      "description": "Basis is an open-source social framework for VR and Desktop usage.",
+      "summary": "An open-source social framework for building virtual reality and desktop interactive experiences.",
+      "language": "C#",
+      "stars": 553,
+      "tags": [
+        "vr",
+        "social-framework",
+        "gamedev",
+        "unity"
+      ],
+      "category": "Game Dev & Unity",
+      "starred_at": "2024-06-09T10:40:56Z"
     },
     {
       "full_name": "TokyoYoshida/ExampleOfiOSLiDAR",
@@ -4064,22 +4080,6 @@
       "starred_at": "2021-05-01T05:57:44Z"
     },
     {
-      "full_name": "BasisVR/Basis",
-      "url": "https://github.com/BasisVR/Basis",
-      "description": "Basis is an open-source social framework for VR and Desktop usage.",
-      "summary": "An open-source social framework for building virtual reality and desktop interactive experiences.",
-      "language": "C#",
-      "stars": 548,
-      "tags": [
-        "vr",
-        "social-framework",
-        "gamedev",
-        "unity"
-      ],
-      "category": "Game Dev & Unity",
-      "starred_at": "2024-06-09T10:40:56Z"
-    },
-    {
       "full_name": "Unity-Technologies/Megacity-2019",
       "url": "https://github.com/Unity-Technologies/Megacity-2019",
       "description": "Megacity is a sample showcasing streaming a large scale environment. It also contains an action-packed, multiplayer shooter mode. It leverages the power of Netcode for Entities for an immersive, multiplayer experience that can support 64+ players simultaneously.",
@@ -4096,27 +4096,12 @@
       "starred_at": "2023-08-25T01:08:36Z"
     },
     {
-      "full_name": "ShikemokuMK/tyranoscript",
-      "url": "https://github.com/ShikemokuMK/tyranoscript",
-      "description": "novel game engine for Browser, iOS, Android , etc ",
-      "summary": "A visual novel game engine for browsers and mobile platforms.",
-      "language": "JavaScript",
-      "stars": 546,
-      "tags": [
-        "visual-novel",
-        "game-engine",
-        "javascript"
-      ],
-      "category": "Game Dev & Unity",
-      "starred_at": "2021-01-14T19:28:57Z"
-    },
-    {
       "full_name": "software-mansion/react-native-bottom-sheet",
       "url": "https://github.com/software-mansion/react-native-bottom-sheet",
       "description": "Provides bottom-sheet components for React Native.",
       "summary": "A performant and highly customizable bottom sheet component for React Native applications.",
       "language": "Kotlin",
-      "stars": 545,
+      "stars": 546,
       "tags": [
         "react-native",
         "ui-components",
@@ -4127,12 +4112,27 @@
       "starred_at": "2026-05-28T15:25:40Z"
     },
     {
+      "full_name": "ShikemokuMK/tyranoscript",
+      "url": "https://github.com/ShikemokuMK/tyranoscript",
+      "description": "novel game engine for Browser, iOS, Android , etc ",
+      "summary": "A visual novel game engine for browsers and mobile platforms.",
+      "language": "JavaScript",
+      "stars": 544,
+      "tags": [
+        "visual-novel",
+        "game-engine",
+        "javascript"
+      ],
+      "category": "Game Dev & Unity",
+      "starred_at": "2021-01-14T19:28:57Z"
+    },
+    {
       "full_name": "AndrewPaglusch/FlashPaper",
       "url": "https://github.com/AndrewPaglusch/FlashPaper",
       "description": "One-time encrypted password/secret sharing",
       "summary": "A self-hosted web application for sharing one-time encrypted secrets and passwords.",
       "language": "PHP",
-      "stars": 530,
+      "stars": 531,
       "tags": [
         "encryption",
         "secrets",
@@ -4148,7 +4148,7 @@
       "description": "A compiler for compiling C# to Udon assembly",
       "summary": "A compiler that translates C# code into Udon assembly for VRChat scripting.",
       "language": "C#",
-      "stars": 513,
+      "stars": 514,
       "tags": [
         "compiler",
         "csharp",
@@ -4164,7 +4164,7 @@
       "description": "YetAnotherHttpHandler brings the power of HTTP/2 (and gRPC) to Unity and .NET Standard.",
       "summary": "Brings high-performance HTTP/2 and gRPC support to Unity and .NET Standard environments.",
       "language": "C#",
-      "stars": 512,
+      "stars": 513,
       "tags": [
         "csharp",
         "grpc",
@@ -4195,7 +4195,7 @@
       "description": "A font file available from Google Fonts.",
       "summary": "A pixel-art style Gothic font file available via Google Fonts.",
       "language": "Python",
-      "stars": 505,
+      "stars": 509,
       "tags": [
         "typography",
         "fonts",
@@ -4211,7 +4211,7 @@
       "description": "Open-source comic reader library for JS/TS",
       "summary": "An open-source library for building comic and manga readers in JavaScript and TypeScript.",
       "language": "TypeScript",
-      "stars": 488,
+      "stars": 490,
       "tags": [
         "comic-reader",
         "typescript",
@@ -4226,7 +4226,7 @@
       "description": "Audio reactive prefabs for VRChat",
       "summary": "A system for creating audio-reactive effects and prefabs within VRChat worlds.",
       "language": "ShaderLab",
-      "stars": 486,
+      "stars": 487,
       "tags": [
         "vrchat",
         "unity",
@@ -4258,7 +4258,7 @@
       "description": "Unity Editor extension for making VRChat worlds",
       "summary": "A Unity Editor extension designed to streamline the creation of VRChat worlds.",
       "language": "C#",
-      "stars": 470,
+      "stars": 471,
       "tags": [
         "unity",
         "vrchat",
@@ -4290,7 +4290,7 @@
       "description": "Pastefy is an feature-rich Open Source self-hostable Pastebin.",
       "summary": "A feature-rich, open-source, and self-hostable pastebin alternative with Markdown and Mermaid support.",
       "language": "Vue",
-      "stars": 466,
+      "stars": 468,
       "tags": [
         "pastebin",
         "self-hosted",
@@ -4306,7 +4306,7 @@
       "description": "VMCProtocol Receiver asset for Unity. Easy to use! / バーチャルモーションキャプチャーなどVMCProtocolを受信してUnityに反映するスクリプトです。",
       "summary": "Unity asset for receiving VMCProtocol data to animate virtual avatars in real-time.",
       "language": "C#",
-      "stars": 453,
+      "stars": 452,
       "tags": [
         "unity",
         "vmc-protocol",
@@ -4384,7 +4384,7 @@
       "description": "A basic video player made for VRChat using Udon and UdonSharp",
       "summary": "A video player implementation for VRChat using Udon and UdonSharp.",
       "language": "C#",
-      "stars": 411,
+      "stars": 410,
       "tags": [
         "vrchat",
         "udon",
@@ -4400,7 +4400,7 @@
       "description": "A collection of USD fileformat plugins",
       "summary": "A collection of plugins for extending Universal Scene Description (USD) file format support.",
       "language": "C++",
-      "stars": 403,
+      "stars": 404,
       "tags": [
         "usd",
         "graphics",
@@ -4478,7 +4478,7 @@
       "description": "A simple, self-hosted, alternative to Streamable",
       "summary": "A simple, self-hosted alternative to Streamable for video hosting and playback.",
       "language": "Go",
-      "stars": 362,
+      "stars": 360,
       "tags": [
         "video",
         "streaming",
@@ -4558,7 +4558,7 @@
       "description": "A font file available from Google Fonts.",
       "summary": "A dynamic and rhythmic Japanese font file available via Google Fonts.",
       "language": "Python",
-      "stars": 304,
+      "stars": 307,
       "tags": [
         "typography",
         "fonts",
@@ -4574,7 +4574,7 @@
       "description": "Typeface harmonizing Inter and Noto Sans JP",
       "summary": "A typeface that harmonizes the Inter font with Noto Sans JP for better readability.",
       "language": "Python",
-      "stars": 259,
+      "stars": 264,
       "tags": [
         "typography",
         "font",
@@ -4776,7 +4776,7 @@
       "description": "Util collection for Japanese text processing. Hiraganize, Katakanize, and Romanize.",
       "summary": "A utility collection for processing Japanese text, including Romanization and Kana conversion.",
       "language": "JavaScript",
-      "stars": 167,
+      "stars": 166,
       "tags": [
         "japanese",
         "text-processing",
@@ -4934,7 +4934,7 @@
       "description": "",
       "summary": "An AI-powered tool developed by Lifemate AI for personal or assistant use.",
       "language": "Python",
-      "stars": 95,
+      "stars": 96,
       "tags": [
         "ai-assistant",
         "python",
@@ -4949,7 +4949,7 @@
       "description": "Unity C# script for material conversion",
       "summary": "A Unity C# script for converting materials between different shaders.",
       "language": "C#",
-      "stars": 91,
+      "stars": 92,
       "tags": [
         "unity",
         "c-sharp",
@@ -5055,21 +5055,6 @@
       "starred_at": "2021-01-14T19:28:22Z"
     },
     {
-      "full_name": "alessandrojean/tankobon",
-      "url": "https://github.com/alessandrojean/tankobon",
-      "description": "[WIP] Self-hosted physical book collection manager.",
-      "summary": "A self-hosted application designed to manage and track physical book and manga collections.",
-      "language": "Vue",
-      "stars": 58,
-      "tags": [
-        "book-manager",
-        "manga",
-        "collection-tracker"
-      ],
-      "category": "Self-Hosted Apps",
-      "starred_at": "2024-04-06T05:24:06Z"
-    },
-    {
       "full_name": "SCRN-VRC/SVM-Face-and-Object-Detection-Shader",
       "url": "https://github.com/SCRN-VRC/SVM-Face-and-Object-Detection-Shader",
       "description": "SVM using HOG descriptors implemented in fragment shaders",
@@ -5084,6 +5069,21 @@
       ],
       "category": "Game Dev & Unity",
       "starred_at": "2021-12-18T04:37:57Z"
+    },
+    {
+      "full_name": "alessandrojean/tankobon",
+      "url": "https://github.com/alessandrojean/tankobon",
+      "description": "[WIP] Self-hosted physical book collection manager.",
+      "summary": "A self-hosted application designed to manage and track physical book and manga collections.",
+      "language": "Vue",
+      "stars": 56,
+      "tags": [
+        "book-manager",
+        "manga",
+        "collection-tracker"
+      ],
+      "category": "Self-Hosted Apps",
+      "starred_at": "2024-04-06T05:24:06Z"
     },
     {
       "full_name": "Thryrallo/UdonPrefabs",
@@ -5169,7 +5169,7 @@
       "description": "",
       "summary": "C# bindings and middleware for the CRI ADX audio engine.",
       "language": "C#",
-      "stars": 35,
+      "stars": 36,
       "tags": [
         "csharp",
         "audio-middleware",

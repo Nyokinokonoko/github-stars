@@ -2,7 +2,7 @@
 
 **357** starred repositories by [`nyokinokonoko`](https://github.com/nyokinokonoko?tab=stars), organized by category.
 
-_Last updated: 2026-12-21T14:29:50+00:00_
+_Last updated: 2026-12-28T15:47:56+00:00_
 
 ## Categories
 
